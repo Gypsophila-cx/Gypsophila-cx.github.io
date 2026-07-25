@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="googlebot" content="noindex,indexifembedded" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Reveal.js 学术幻灯片测试</title>
+
+    <link rel="stylesheet" href="/reveal.js/dist/reset.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/reveal.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/theme/white.css?v=1.7.0">
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="/reveal.js/plugin/highlight/monokai.css?v=1.7.0">
+
+    <link rel="stylesheet" href="/css/reveal-academic.css">
+
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown>
+          <textarea data-template>
+
+# Reveal.js 学术幻灯片测试
+
+数学、数值分析与科学计算
+
+<small>Hexo + hexo-reveal-embed 1.7.0</small>
+
+Notes:
+这是标题页的演讲者备注。按 S 键可以打开 speaker view。
+
+---
+
+## Markdown 与行内公式
+
+- 普通 Markdown 列表
+- 中英文 mixed typesetting
+- 行内公式：$R_{m+2k}^{m}(r)=r^m P_k^{(0,m)}(2r^2-1)$
+- 方向键用于水平或垂直翻页
+
+---
+
+## 正交关系
+
+\[
+R_{m+2k}^{m}(r)
+=
+r^m P_k^{(0,m)}(2r^2-1)
+\]
+
+\[
+\int_0^1
+R_n^m(r)R_{n'}^m(r)\,r\,\mathrm{d}r
+=
+\frac{\delta_{nn'}}{2(n+1)}.
+\]
+
+---
+
+## 多行公式
+
+\[
+\begin{aligned}
+c_k
+&= 2(k+1)\int_0^1 f(r)R_{m+2k}^{m}(r)\,r\,\mathrm{d}r, \\
+f_N(r)
+&= \sum_{k=0}^{N} c_k R_{m+2k}^{m}(r), \\
+\lVert f-f_N\rVert_{L^2_r}
+&\longrightarrow 0 \qquad (N\to\infty).
+\end{aligned}
+\]
+
+---
+
+## 相对路径图片
+
+![Test figure](figures/test-figure.svg)
+
+<small>图片位于当前幻灯片目录下的 `figures/` 子目录。</small>
+
+---
+
+## Julia 代码与逐步行高亮
+
+```julia [1-3|5-8|10]
+using SpecialFunctions
+
+function radial_zernike(m, k, r)
+    x = 2r^2 - 1
+    return r^m * jacobiP(k, 0, m, x)
+end
+
+r = range(0, 1; length=256)
+values = radial_zernike.(2, 4, r)
+```
+
+---
+
+## Fragment 与水平翻页
+
+<p class="fragment">第一步：选择正交基。</p>
+<p class="fragment">第二步：计算谱系数。</p>
+<p class="fragment">第三步：评估截断误差。</p>
+
+<p class="fragment"><strong>本页由水平分隔符生成。</strong></p>
+
+---
+
+## 垂直幻灯片 1/2
+
+这一组使用当前版本 Markdown 插件的 `verticalSeparator`。
+
+- 向下翻页进入下一层
+- 向右翻页离开本组
+
+--
+
+## 垂直幻灯片 2/2
+
+垂直页面可用于补充推导、证明或实验细节。
+
+Notes:
+这是垂直幻灯片中的备注，用于验证 RevealNotes 与 Markdown notes 分隔符。
+
+---
+
+## 验证完成
+
+- MathJax 3 数学公式
+- Highlight.js Julia 代码
+- Speaker notes
+- Fragment 与嵌套幻灯片
+- 相对路径 SVG
+
+
+          </textarea>
+        </section>
+      </div>
+    </div>
+
+    <script src="/reveal.js/dist/reveal.js?v=1.7.0"></script>
+    <script src="/reveal.js/plugin/markdown/markdown.js?v=1.7.0"></script><script src="/reveal.js/plugin/highlight/highlight.js?v=1.7.0"></script><script src="/reveal.js/plugin/notes/notes.js?v=1.7.0"></script><script src="/reveal.js/plugin/math/math.js"></script>
+    
+    <script>
+      Reveal.initialize({
+        ...{"hash":true,"controls":true,"progress":true,"center":true,"slideNumber":"c/t","transition":"none","backgroundTransition":"fade","width":1280,"height":720,"margin":0.06,"minScale":0.2,"maxScale":2,"markdown":{"separator":"^\\r?\\n---\\r?\\n$","verticalSeparator":"^\\r?\\n--\\r?\\n$","notesSeparator":"^\\s*Notes?:"}},
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.MathJax3],
+      }).then(() => {
+        document.querySelectorAll('.reveal .slides a[href]:not([target])')
+          .forEach((a) => a.target ||= ( "_blank" || '_top'));
+      });
+    </script>
+  </body>
+</html>

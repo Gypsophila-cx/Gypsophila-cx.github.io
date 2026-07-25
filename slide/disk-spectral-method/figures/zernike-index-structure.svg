@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+  <title id="title">Triangular admissible index set for Zernike polynomials</title>
+  <desc id="desc">Rows for total degree n from zero to six and columns for angular order m, with points where absolute m is at most n and parity agrees.</desc>
+  <rect width="900" height="460" rx="22" fill="#f8fafc"/>
+  <g font-family="Arial, sans-serif">
+    <text x="450" y="42" text-anchor="middle" fill="#111827" font-size="27" font-weight="700">n = |m| + 2k</text>
+    <g stroke="#cbd5e1" stroke-width="1">
+      <line x1="150" y1="390" x2="810" y2="390"/>
+      <line x1="480" y1="72" x2="480" y2="408"/>
+    </g>
+    <g fill="#475569" font-size="20" text-anchor="middle">
+      <text x="180" y="428">−6</text>
+      <text x="280" y="428">−4</text>
+      <text x="380" y="428">−2</text>
+      <text x="480" y="428">0</text>
+      <text x="580" y="428">2</text>
+      <text x="680" y="428">4</text>
+      <text x="780" y="428">6</text>
+      <text x="842" y="397" font-size="24">m</text>
+    </g>
+    <g fill="#475569" font-size="20" text-anchor="end">
+      <text x="122" y="360">0</text>
+      <text x="122" y="310">1</text>
+      <text x="122" y="260">2</text>
+      <text x="122" y="210">3</text>
+      <text x="122" y="160">4</text>
+      <text x="122" y="110">5</text>
+      <text x="122" y="60">6</text>
+      <text x="94" y="41" font-size="24">n</text>
+    </g>
+    <g fill="#2563eb" stroke="#1e40af" stroke-width="2">
+      <circle cx="480" cy="352" r="11"/>
+      <circle cx="430" cy="302" r="11"/><circle cx="530" cy="302" r="11"/>
+      <circle cx="380" cy="252" r="11"/><circle cx="480" cy="252" r="11"/><circle cx="580" cy="252" r="11"/>
+      <circle cx="330" cy="202" r="11"/><circle cx="430" cy="202" r="11"/><circle cx="530" cy="202" r="11"/><circle cx="630" cy="202" r="11"/>
+      <circle cx="280" cy="152" r="11"/><circle cx="380" cy="152" r="11"/><circle cx="480" cy="152" r="11"/><circle cx="580" cy="152" r="11"/><circle cx="680" cy="152" r="11"/>
+      <circle cx="230" cy="102" r="11"/><circle cx="330" cy="102" r="11"/><circle cx="430" cy="102" r="11"/><circle cx="530" cy="102" r="11"/><circle cx="630" cy="102" r="11"/><circle cx="730" cy="102" r="11"/>
+      <circle cx="180" cy="52" r="11"/><circle cx="280" cy="52" r="11"/><circle cx="380" cy="52" r="11"/><circle cx="480" cy="52" r="11"/><circle cx="580" cy="52" r="11"/><circle cx="680" cy="52" r="11"/><circle cx="780" cy="52" r="11"/>
+    </g>
+    <path d="M 480 352 L 180 52 M 480 352 L 780 52" fill="none" stroke="#ef4444" stroke-width="3" stroke-dasharray="8 7"/>
+    <text x="660" y="345" fill="#b91c1c" font-size="21">|m| ≤ n, same parity</text>
+  </g>
+</svg>

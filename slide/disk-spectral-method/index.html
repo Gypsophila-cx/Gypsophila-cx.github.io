@@ -1,0 +1,445 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="googlebot" content="noindex,indexifembedded" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Zernike Polynomials and Spectral Methods on the Disk</title>
+
+    <link rel="stylesheet" href="/reveal.js/dist/reset.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/reveal.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/theme/white.css?v=1.7.0">
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="/reveal.js/plugin/highlight/monokai.css?v=1.7.0">
+
+    <link rel="stylesheet" href="/css/reveal-academic.css">
+
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown>
+          <textarea data-template>
+
+<!-- .slide: class="disk-slide-large" -->
+
+# Zernike Polynomials
+
+### Spectral methods on the unit disk
+
+<small>Geometry, regularity, transforms, and PDE structure</small>
+
+Notes:
+This presentation distills the Zernike discussion and computational questions
+from the accompanying article on spectral methods on the disk.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Why the disk is different
+
+- Polar coordinates respect the boundary $r=1$
+- Angular periodicity suggests a Fourier expansion
+- Smoothness at $r=0$ couples angular frequency and radial behavior
+- A disk basis should encode this coupling before discretization
+
+![Angular Fourier modes and radial Zernike modes](figures/disk-basis-structure.svg)
+<!-- .element: class="disk-figure" -->
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Angular Fourier decomposition
+
+$$
+f(r,\theta) =
+\sum_{m\in\mathbb Z} f_m(r)e^{\mathrm{i}m\theta}.
+$$
+
+The polar representation is unchanged by
+
+$$
+(r,\theta)\longmapsto(-r,\theta+\pi).
+$$
+
+For a smooth Cartesian function, the $m$-th radial factor has the form
+
+$$
+f_m(r)=r^{|m|}A_m(r^2).
+$$
+
+Notes:
+The article derives the origin condition from
+$(x\pm \mathrm{i}y)^{|m|}=r^{|m|}e^{\pm\mathrm{i}|m|\theta}$.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Radial Zernike polynomials
+
+For $m,k\geq 0$, define
+
+$$
+R_{m+2k}^{m}(r) =
+r^m P_k^{(0,m)}(2r^2-1),
+\qquad m,k\geq 0.
+$$
+
+- $m$: angular order
+- $k$: radial order
+- $n=m+2k$: total polynomial degree
+
+The factor $r^m$ and the polynomial in $r^2$ build the origin regularity
+into the basis.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## From Jacobi to disk modes
+
+The article uses the equivalent Jacobi representations
+
+$$
+R_n^m(r) =
+(-1)^{(n-m)/2}r^m
+P_{(n-m)/2}^{(m,0)}(1-2r^2) =
+r^m P_{(n-m)/2}^{(0,m)}(2r^2-1).
+$$
+
+A compact complex convention is
+
+$$
+Z_n^m(r,\theta) =
+R_n^{|m|}(r)e^{\mathrm{i}m\theta},
+\qquad n=|m|+2k.
+$$
+
+<p class="disk-convention">
+The article also uses the equivalent real sine/cosine convention.
+</p>
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Allowed indices
+
+The pair $(n,m)$ must satisfy
+
+$$
+|m|\leq n,
+\qquad
+n-|m|\ \text{even}.
+$$
+
+![Triangular Zernike index structure](figures/zernike-index-structure.svg)
+<!-- .element: class="disk-figure" -->
+
+Each new total degree adds one row of admissible angular modes.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## First radial basis functions
+
+For $m=0$,
+
+$$
+R_0^0=1,
+\qquad
+R_2^0=2r^2-1,
+\qquad
+R_4^0=6r^4-6r^2+1.
+$$
+
+For $m=1$,
+
+$$
+R_1^1=r,
+\qquad
+R_3^1=3r^3-2r,
+\qquad
+R_5^1=10r^5-12r^3+3r.
+$$
+
+The degree sequence advances by two for each fixed angular order.
+
+---
+
+<!-- .slide: class="disk-slide-compact" -->
+
+## Orthogonality and convention
+
+With the article's radial normalization $R_n^m(1)=1$,
+
+$$
+\int_0^1
+R_n^m(r)R_{n'}^m(r)r\mathrm{d}r =
+\frac{\delta_{nn'}}{2(n+1)}.
+$$
+
+For the complex modes
+$Z_n^m=R_n^{|m|}e^{\mathrm{i}m\theta}$,
+
+$$
+\int_0^{2\pi}\int_0^1
+Z_n^m(r,\theta)
+\overline{Z_{n'}^{m'}(r,\theta)}
+r\mathrm{d}r\mathrm{d}\theta =
+\frac{\pi}{n+1}\delta_{nn'}\delta_{mm'}.
+$$
+
+<p class="disk-convention">
+This constant belongs to the complex convention; the article's real
+sine/cosine modes have the corresponding angular normalization factors.
+</p>
+
+---
+
+<!-- .slide: class="disk-slide-compact" -->
+
+## Zernike expansion
+
+<div class="disk-math-block">
+\[
+\begin{aligned}
+f(r,\theta)
+&=
+\sum_{m=-M}^{M} f_m(r)e^{\mathrm{i}m\theta},
+\\
+f_m(r)
+&\approx
+\sum_{k=0}^{N_m}
+\widehat f_{k,m}
+R_{|m|+2k}^{|m|}(r).
+\end{aligned}
+\]
+</div>
+
+Formally,
+
+$$
+f(r,\theta) =
+\sum_{m\in\mathbb Z}
+\sum_{k\geq 0}
+\widehat f_{k,m}
+R_{|m|+2k}^{|m|}(r)
+e^{\mathrm{i}m\theta}.
+$$
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Triangular truncation
+
+The article truncates by total degree:
+
+<div class="disk-math-block">
+\[
+f_N(r,\theta) =
+\sum_{n=0}^{N}
+\sum_{\substack{m=-n\\m\equiv n\pmod 2}}^{n}
+c_n^m Z_n^m(r,\theta).
+\]
+</div>
+
+The number of retained modes is
+
+$$
+\frac{(N+1)(N+2)}{2}.
+$$
+
+This ordering mirrors the triangular $(n,m)$ index set.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Values to coefficients
+
+The route described in the article separates the two coordinates:
+
+- angular integrals by FFT
+  <!-- .element: class="fragment" -->
+
+- radial weighted integrals by Gauss quadrature
+  <!-- .element: class="fragment" -->
+
+- all $|m|\leq M$ angular modes in
+  $\mathcal{O}(NM\log M)$
+  <!-- .element: class="fragment" -->
+
+- direct radial transforms in
+  $\mathcal{O}(N^2M)$
+  <!-- .element: class="fragment" -->
+
+For $M\asymp N$, this assessment gives
+$\mathcal{O}(N^3)$ overall work.
+
+--
+
+<!-- .slide: class="disk-slide" -->
+
+## Transform skeleton
+
+```julia [1-4|6-10]
+# Schematic: angular FFT followed by radial quadrature
+for j in eachindex(r)
+    angular[:, j] = fft(samples[:, j])
+end
+
+for m in -M:M
+    coefficients[:, m] =
+        radial_gauss_transform(angular[m, :], m)
+end
+```
+
+<p class="disk-convention">
+Pseudocode only: the article's computational question is how to accelerate
+the radial transform across many $m$.
+</p>
+
+Notes:
+This slide visualizes the two-stage organization; it is not a complete
+implementation of a fast Zernike transform.
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Zernike and Fourier–Bessel
+
+### A comparison axis
+
+- Zernike radial factors are polynomials with Jacobi structure
+- Fourier–Bessel radial factors arise from separated Bessel equations
+- Both combine radial functions with angular Fourier modes
+- Boundary treatment and transform cost are part of the method choice
+
+<p class="disk-convention">
+The article cites Fourier–Bessel expansions as a competing disk basis; it does
+not claim a universal winner.
+</p>
+
+Notes:
+This is a structural comparison only. Accuracy and efficiency depend on the
+problem, truncation, boundary conditions, and available transforms.
+
+---
+
+<!-- .slide: class="disk-slide-compact" -->
+
+## Poisson equation: mode separation
+
+For
+
+$$
+\Delta u=f
+\quad\text{in }\mathbb D,
+\qquad
+u(1,\theta)=0,
+$$
+
+the polar Laplacian is
+
+$$
+\Delta =
+\frac{\partial^2}{\partial r^2}
++\frac{1}{r}\frac{\partial}{\partial r}
++\frac{1}{r^2}\frac{\partial^2}{\partial\theta^2}.
+$$
+
+Each angular order leads to a radial problem
+
+$$
+\left(
+\frac{\mathrm{d}^2}{\mathrm{d}r^2}
++\frac{1}{r}\frac{\mathrm{d}}{\mathrm{d}r}
+-\frac{m^2}{r^2}
+\right)v^m(r) =
+f^m(r).
+$$
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Potential approach for PDE discretization
+
+- Fourier modes decouple the angular variable
+- Zernike factors already satisfy the required origin behavior
+- Jacobi recurrences can organize radial operator actions
+- Boundary conditions still have to be imposed at $r=1$
+
+### Possible direction
+
+Use the radial Zernike identities to seek sparse or structured solvers for the
+family of mode equations.
+
+<p class="disk-convention">
+The article presents this as the next construction step, not as a completed
+complexity result.
+</p>
+
+---
+
+<!-- .slide: class="disk-slide" -->
+
+## Fast Zernike transforms
+
+### Open question
+
+Can the radial coefficient transforms acquire an FFT-like fast algorithm
+without prohibitive setup cost?
+
+- The article identifies the radial step as the bottleneck
+- Butterfly/HSS-based acceleration is mentioned as a possible direction
+- Large preprocessing cost favors problems with repeated transforms
+- Stability and practical crossover sizes remain computational questions
+
+Notes:
+Avoid interpreting the possible acceleration as an established uniformly fast
+method for every disk problem.
+
+---
+
+<!-- .slide: class="disk-slide-large" -->
+
+## Main takeaways
+
+- Fourier modes describe angular behavior
+- Zernike polynomials encode radial regularity
+- Jacobi structure supplies orthogonality and recurrence
+- Triangular indices match total-degree truncation
+- Disk PDEs separate into radial mode problems
+- Fast radial transforms remain a central open direction
+
+
+          </textarea>
+        </section>
+      </div>
+    </div>
+
+    <script src="/reveal.js/dist/reveal.js?v=1.7.0"></script>
+    <script src="/reveal.js/plugin/markdown/markdown.js?v=1.7.0"></script><script src="/reveal.js/plugin/highlight/highlight.js?v=1.7.0"></script><script src="/reveal.js/plugin/notes/notes.js?v=1.7.0"></script><script src="/reveal.js/plugin/math/math.js"></script>
+    
+    <script>
+      Reveal.initialize({
+        ...{"hash":true,"controls":true,"progress":true,"center":true,"slideNumber":"c/t","transition":"none","backgroundTransition":"fade","width":1280,"height":720,"margin":0.06,"minScale":0.2,"maxScale":2,"markdown":{"separator":"^\\r?\\n---\\r?\\n$","verticalSeparator":"^\\r?\\n--\\r?\\n$","notesSeparator":"^\\s*Notes?:"}},
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.MathJax3],
+      }).then(() => {
+        document.querySelectorAll('.reveal .slides a[href]:not([target])')
+          .forEach((a) => a.target ||= ( "_blank" || '_top'));
+      });
+    </script>
+  </body>
+</html>

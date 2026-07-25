@@ -1,0 +1,133 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="googlebot" content="noindex,indexifembedded" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Slide Post Demo</title>
+
+    <link rel="stylesheet" href="/reveal.js/dist/reset.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/reveal.css?v=1.7.0">
+    <link rel="stylesheet" href="/reveal.js/dist/theme/white.css?v=1.7.0">
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="/reveal.js/plugin/highlight/monokai.css?v=1.7.0">
+
+    <link rel="stylesheet" href="/css/reveal-academic.css">
+
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown>
+          <textarea data-template>
+
+# Slide Post Demo
+
+### Hexo post + Reveal.js presentation
+
+<small>由 `npx hexo new-slide` 创建</small>
+
+Notes:
+这是标题页的 speaker notes。按 S 键可打开演讲者视图。
+
+---
+
+## 普通列表与行内数学
+
+- Slide Post 仍属于普通 Hexo posts 集合
+- 首页只渲染 `<!-- more -->` 之前的摘要
+- 行内数学：$e^{i\pi}+1=0$
+- 详情页在摘要之后加载 Reveal iframe
+
+---
+
+## 行间数学
+
+\[
+\widehat{f}_k
+=
+\frac{1}{2\pi}\int_{-\pi}^{\pi}
+f(x)e^{-ikx}\,\mathrm{d}x
+\]
+
+\[
+f_N(x)=\sum_{k=-N}^{N}\widehat{f}_k e^{ikx}.
+\]
+
+---
+
+## Julia 代码
+
+```julia [1-2|4-7|9]
+using LinearAlgebra
+using FFTW
+
+function spectral_energy(values)
+    coefficients = fft(values) / length(values)
+    return sum(abs2, coefficients)
+end
+
+spectral_energy(sin.(range(0, 2π; length=128)))
+```
+
+---
+
+## Fragment
+
+<p class="fragment">第一步：编辑普通 post 的摘要和元数据。</p>
+<p class="fragment">第二步：编辑 `_slides/slide-post-demo/index.md`。</p>
+<p class="fragment">第三步：通过全屏链接进行演示。</p>
+
+---
+
+## 相对资源
+
+![Slide Post flow](figures/slide-post-flow.svg)
+
+<small>图片使用相对于当前 Slide Markdown 的路径。</small>
+
+---
+
+## 垂直幻灯片 1/2
+
+这一页和下一页由 `verticalSeparator` 组成。
+
+--
+
+## 垂直幻灯片 2/2
+
+- 向下进入本页
+- 向右离开垂直组
+
+Notes:
+这是垂直幻灯片的 speaker notes，用于验证 RevealNotes。
+
+---
+
+# Thank you
+
+<p class="fragment">Questions?</p>
+
+
+          </textarea>
+        </section>
+      </div>
+    </div>
+
+    <script src="/reveal.js/dist/reveal.js?v=1.7.0"></script>
+    <script src="/reveal.js/plugin/markdown/markdown.js?v=1.7.0"></script><script src="/reveal.js/plugin/highlight/highlight.js?v=1.7.0"></script><script src="/reveal.js/plugin/notes/notes.js?v=1.7.0"></script><script src="/reveal.js/plugin/math/math.js"></script>
+    
+    <script>
+      Reveal.initialize({
+        ...{"hash":true,"controls":true,"progress":true,"center":true,"slideNumber":"c/t","transition":"none","backgroundTransition":"fade","width":1280,"height":720,"margin":0.06,"minScale":0.2,"maxScale":2,"markdown":{"separator":"^\\r?\\n---\\r?\\n$","verticalSeparator":"^\\r?\\n--\\r?\\n$","notesSeparator":"^\\s*Notes?:"}},
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.MathJax3],
+      }).then(() => {
+        document.querySelectorAll('.reveal .slides a[href]:not([target])')
+          .forEach((a) => a.target ||= ( "_blank" || '_top'));
+      });
+    </script>
+  </body>
+</html>
