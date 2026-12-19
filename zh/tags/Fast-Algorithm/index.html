@@ -37,28 +37,32 @@
   <p hidden id="no-results">未找到匹配的文章。</p>
   
   <section class="year"><h2>2026</h2>
-    <div class="row" id="note-0" data-find="VoltOpt 与 Volterra 积分方程的快速谱方法 Fast Spectral Methods for Volterra Integral Equations With VoltOpt 我们利用 Duffy 变换将变上限积分化为定积分，避免了核函数的人工延拓。借助递推关系，光滑核与弱奇异核的 N 阶 Volterra 谱矩阵可分别用 O(N) 和 O(N²) 次运算构造，光滑非线性 Volterra 积分可用 O(N² log N) 次运算求值。 We use the Duffy map to fix the integration limits without extending the kernel beyond the Volterra triangle. Recurrences let us construct N × N spectral matrices for smooth and weakly singular kernels in O(N) and O(N²) operations, respectively, and evaluate smooth nonlinear Volterra integrals in O(N² log N) operations. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
+    <div class="row" id="note-0" data-find="Sturm–Liouville 本征函数展开的快速变换 Fast Transforms for Sturm–Liouville Eigenfunction Expansions SLtransform 研究如何在 Sturm–Liouville 本征函数与原坐标的 Chebyshev 或 Fourier 基之间快速换基。我们从非均匀弦的振动出发，比较分治法、非振荡相位法与蝶形分解，说明物理权重与空间分辨率如何影响变换的精度和代价。 SLtransform studies fast conversion between Sturm–Liouville eigenfunction expansions and Chebyshev or Fourier series in the original coordinate. A nonuniform string illustrates how the physical weight and spatial resolution affect the accuracy and cost of divide-and-conquer, phase-based and butterfly methods. Scientific Computing 科学计算 Fast Algorithm 快速算法 Eigenvalue Problem 特征值问题">
+      <time datetime="2026-12-19">12-19</time><a href="/2026/12/19/SLtransform/">Sturm–Liouville 本征函数展开的快速变换</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="VoltOpt 与 Volterra 积分方程的快速谱方法 Fast Spectral Methods for Volterra Integral Equations With VoltOpt 我们利用 Duffy 变换将变上限积分化为定积分，避免了核函数的人工延拓。借助递推关系，光滑核与弱奇异核的 N 阶 Volterra 谱矩阵可分别用 O(N) 和 O(N²) 次运算构造，光滑非线性 Volterra 积分可用 O(N² log N) 次运算求值。 We use the Duffy map to fix the integration limits without extending the kernel beyond the Volterra triangle. Recurrences let us construct N × N spectral matrices for smooth and weakly singular kernels in O(N) and O(N²) operations, respectively, and evaluate smooth nonlinear Volterra integrals in O(N² log N) operations. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
       <time datetime="2026-12-19">12-19</time><a href="/2026/12/19/VoltOpt/">VoltOpt 与 Volterra 积分方程的快速谱方法</a>
     </div>
   
-    <div class="row" id="note-1" data-find="层次矩阵 Hierarchical Matrices 比较 H、H²、SSS 与 HSS 矩阵的低秩表示，分析基的复用与消元过程中秩的变化。 A comparison of H, H², SSS and HSS representations, with emphasis on basis reuse and rank growth during elimination. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+    <div class="row" id="note-2" data-find="层次矩阵 Hierarchical Matrices 比较 H、H²、SSS 与 HSS 矩阵的低秩表示，分析基的复用与消元过程中秩的变化。 A comparison of H, H², SSS and HSS representations, with emphasis on basis reuse and rank growth during elimination. Scientific Computing 科学计算 Fast Algorithm 快速算法">
       <time datetime="2026-11-04">11-04</time><a href="/2026/11/04/HierarchicalMat/">层次矩阵</a>
     </div>
   
-    <div class="row" id="note-2" data-find="蝶形算法 The Butterfly Algorithm 从互补低秩结构推导蝶形递推，比较基于相位插值、矩阵分解与骨架选取的构造方法。 Complementary low rank leads to a butterfly recursion that can be constructed by phase interpolation, matrix factorization or skeleton selection. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+    <div class="row" id="note-3" data-find="蝶形算法 The Butterfly Algorithm 从互补低秩结构推导蝶形递推，比较基于相位插值、矩阵分解与骨架选取的构造方法。 Complementary low rank leads to a butterfly recursion that can be constructed by phase interpolation, matrix factorization or skeleton selection. Scientific Computing 科学计算 Fast Algorithm 快速算法">
       <time datetime="2026-11-04">11-04</time><a href="/2026/11/04/Butterfly/">蝶形算法</a>
     </div>
   
-    <div class="row" id="note-3" data-find="球谐变换 Spherical Harmonic Transforms 区分经度和纬度方向的计算，比较快速球谐变换的预计算成本、单次变换复杂度与误差传播。 Fast spherical harmonic transforms differ in how they organize the latitude calculation, amortize setup costs and control error propagation. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
+    <div class="row" id="note-4" data-find="球谐变换 Spherical Harmonic Transforms 区分经度和纬度方向的计算，比较快速球谐变换的预计算成本、单次变换复杂度与误差传播。 Fast spherical harmonic transforms differ in how they organize the latitude calculation, amortize setup costs and control error propagation. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
       <time datetime="2026-10-17">10-17</time><a href="/2026/10/17/SphericalHarmonic/">球谐变换</a>
     </div>
   
-    <div class="row" id="note-4" data-find="振荡微分方程 Oscillatory Differential Equations 用 Riccati 方程计算高频区间的相位导数，再以 Appell 方程延拓至低频区间。 A Riccati equation determines the phase derivative in high-frequency regions, and Appell’s equation continues the representation into low-frequency regions. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+    <div class="row" id="note-5" data-find="振荡微分方程 Oscillatory Differential Equations 用 Riccati 方程计算高频区间的相位导数，再以 Appell 方程延拓至低频区间。 A Riccati equation determines the phase derivative in high-frequency regions, and Appell’s equation continues the representation into low-frequency regions. Scientific Computing 科学计算 Fast Algorithm 快速算法">
       <time datetime="2026-03-08">03-08</time><a href="/2026/03/08/OscillatoryDE/">振荡微分方程</a>
     </div>
   </section>
   <section class="year"><h2>2024</h2>
-    <div class="row" id="note-5" data-find="快速 Fourier 变换 The Fast Fourier Transform 从循环群上的特征标正交性出发，按奇偶下标分解离散 Fourier 变换，推导基二蝶形运算。 Orthogonality of characters on the cyclic group fixes the normalization. Splitting even and odd indices then yields the radix-two butterfly. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+    <div class="row" id="note-6" data-find="快速 Fourier 变换 The Fast Fourier Transform 从循环群上的特征标正交性出发，按奇偶下标分解离散 Fourier 变换，推导基二蝶形运算。 Orthogonality of characters on the cyclic group fixes the normalization. Splitting even and odd indices then yields the radix-two butterfly. Scientific Computing 科学计算 Fast Algorithm 快速算法">
       <time datetime="2024-04-28">04-28</time><a href="/2024/04/28/FFT/">快速 Fourier 变换</a>
     </div>
   </section>
