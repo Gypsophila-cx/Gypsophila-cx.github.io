@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -240,7 +240,7 @@ mjx-container[display="true"] + br {
 <p>若各中心采用相同的高斯形状参数，且节点集能唯一确定某一总次数的完整多项式空间中的插值多项式，则平坦极限给出相应的多项式插值。各中心的宽度独立变化时，不能直接沿用这一结论。随着共同的形状参数趋于零，高斯插值矩阵的各列趋于相同。RBF–QR 等算法通过换基缓解这种数值线性相关性。参数选择适当时，逼近精度可与 Chebyshev–Fourier 方法相当。</p>
 <p>在规则圆盘上，径向基函数的额外开销可能抵消其灵活性带来的收益。当边界不规则、节点散乱或需局部加密，又或难以构造全局参数化时，其优势更为明显。</p>
 <h2 id="方法比较"><a href="#方法比较" class="headerlink" title="方法比较"></a>方法比较</h2><p>下表汇总了以上估计。表中的几何收敛以函数在适当邻域内解析、分辨率足够且计算稳定为前提。仅有光滑性不足以保证几何衰减。</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="表格，可横向滚动"><table>
 <thead>
 <tr>
 <th>方法</th>
@@ -299,7 +299,7 @@ mjx-container[display="true"] + br {
 <td>直接分解为 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="6.373ex" height="2.451ex" role="img" focusable="false" viewBox="0 -833.2 2817 1083.2"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><use href="#mx132"></use></g></g><g data-mml-node="mo" transform="translate(796,0)"><use href="#mx7"></use></g><g data-mml-node="msup" transform="translate(1185,0)"><g data-mml-node="mi"><use href="#mx57"></use></g><g data-mml-node="mn" transform="translate(839.5,363) scale(0.707)"><use href="#mx50"></use></g></g><g data-mml-node="mo" transform="translate(2428,0)"><use href="#mx11"></use></g></g></g></svg></mjx-container></td>
 <td>适合散乱节点和复杂几何</td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <p>在 Boyd 和 Yu [1] 研究的算例中，低阶至中等阶数时，Zernike 多项式通常能以较少系数达到较高精度。截断次数很大或需要反复变换时，带奇偶限制的 Chebyshev–Fourier 展开可能更有优势。Logan–Shepp 多项式便于构造特解，Fourier–Bessel 模态使算子对角化，共形映射则便于复用程序。圆柱 Robert 函数易出现严重病态。若几何形状或节点分布使得结构化网格难以构造，可优先考虑径向基函数。</p>
 <h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
 <li>John P. Boyd, Fu Yu, <em><a target="_blank" rel="noopener" href="https://www.kdocs.cn/l/cf8pzC4tieOC">Comparing seven spectral methods for interpolation and for solving the Poisson equation in a disk: Zernike polynomials, Logan–Shepp ridge polynomials, Chebyshev–Fourier Series, cylindrical Robert functions, Bessel–Fourier expansions, square-to-disk conformal mapping and radial basis functions.</a></em> <em>Journal of Computational Physics</em> 230 (2011), 1408–1438. <a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jcp.2010.11.011">https://doi.org/10.1016/j.jcp.2010.11.011</a></li>

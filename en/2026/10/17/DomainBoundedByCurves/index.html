@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -400,7 +400,7 @@ mjx-container[display="true"] + br {
 </ul>
 <h3 id="Criteria-for-comparing-computational-efficiency"><a href="#Criteria-for-comparing-computational-efficiency" class="headerlink" title="Criteria for comparing computational efficiency"></a>Criteria for comparing computational efficiency</h3><p>On nondegenerate domains, the rectangular method offers standard bases, fast transforms, and established treatments of boundary data. Where cross sections collapse, particularly when <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.698ex;" xmlns="http://www.w3.org/2000/svg" width="7.157ex" height="2.398ex" role="img" focusable="false" viewBox="0 -751.5 3163.6 1060"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx13"></use></g><g data-mml-node="mo" transform="translate(794.8,0)"><use href="#mx1"></use></g><g data-mml-node="msqrt" transform="translate(1850.6,0)"><g transform="translate(853,0)"><g data-mml-node="mi"><use href="#mx37"></use></g></g><g data-mml-node="mo" transform="translate(0,-108.5)"><use href="#mx136"></use></g><rect width="460" height="60" x="853" y="631.5"></rect></g></g></g></svg></mjx-container> and <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.439ex;" xmlns="http://www.w3.org/2000/svg" width="1.041ex" height="1.439ex" role="img" focusable="false" viewBox="0 -442 460 636"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx37"></use></g></g></g></svg></mjx-container> has simple endpoint zeros, generalized Koornwinder polynomials may reach the same accuracy at lower orders. A useful test would separate these geometries, fix the error in physical space, and report degrees of freedom, assembly time, forward and inverse transform times, linear solution time, total runtime, and numerical stability.</p>
 <p>The table distinguishes reported results from expectations based on the mapped formulation derived here.</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll horizontally"><table>
 <thead>
 <tr>
 <th>Criterion</th>
@@ -493,7 +493,7 @@ mjx-container[display="true"] + br {
 <td>Sparsity proofs and high-accuracy numerical examples in [1]</td>
 <td>Sparse formulation derived here, without direct timing comparisons at matched accuracy</td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <h2 id="References"><a href="#References" class="headerlink" title="References"></a>References</h2><ol>
 <li>J. Yao, M. Fasondini, and S. Olver. <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2606.24423"><em>A sparse spectral method on a class of domains bounded by planar algebraic curves</em></a>. arXiv:2606.24423 (2026).</li>
 <li>S. Olver, A. Townsend, and G. Vasil. <a target="_blank" rel="noopener" href="https://doi.org/10.1137/19M1245888">A sparse spectral method on triangles</a>. <em>SIAM Journal on Scientific Computing</em> 41 (2019).</li>
@@ -516,7 +516,19 @@ mjx-container[display="true"] + br {
       <a rel="prev" href="/en/2026/07/25/VolterraIntegralEqn/">← Volterra Integral Equations</a>
       <a rel="next" href="/en/2026/10/17/DiskAndSphere/">Computing on the Disk and the Sphere →</a>
     </nav>
-    <p class="meta"><a href="/2026/10/17/DomainBoundedByCurves/#discussion">Discussion on the original post</a></p>
+    
+    <details class="comments" id="discussion"><summary>Discussion</summary>
+    <script>
+      document.querySelector('#discussion').addEventListener('toggle',function(){
+        if(!this.open || this.querySelector('script[src]')) return;
+        const client=document.createElement('script');
+        const attrs=this.querySelector('template').content.firstElementChild.attributes;
+        for(const attr of attrs) client.setAttribute(attr.name,attr.value);
+        this.appendChild(client);
+      });
+    </script>
+    <template><script src="https://giscus.app/client.js" data-repo="Gypsophila-cx/giscus" data-repo-id="R_kgDOLpqKNQ" data-category="Announcements" data-category-id="DIC_kwDOLpqKNc4CeceR" data-mapping="specific" data-term="DomainBoundedByCurves · en" data-strict="1" data-reactions-enabled="1" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></template>
+    </details>
   </article>
 
 </main>

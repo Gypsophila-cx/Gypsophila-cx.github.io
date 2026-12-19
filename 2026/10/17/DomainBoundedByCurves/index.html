@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -400,7 +400,7 @@ mjx-container[display="true"] + br {
 </ul>
 <h3 id="计算效率的比较准则"><a href="#计算效率的比较准则" class="headerlink" title="计算效率的比较准则"></a>计算效率的比较准则</h3><p>对于非退化区域，矩形方法可复用标准基、快速变换与常见边界处理方法。对于截面在端点处收缩的区域，尤其当 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.698ex;" xmlns="http://www.w3.org/2000/svg" width="7.157ex" height="2.398ex" role="img" focusable="false" viewBox="0 -751.5 3163.6 1060"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx13"></use></g><g data-mml-node="mo" transform="translate(794.8,0)"><use href="#mx1"></use></g><g data-mml-node="msqrt" transform="translate(1850.6,0)"><g transform="translate(853,0)"><g data-mml-node="mi"><use href="#mx37"></use></g></g><g data-mml-node="mo" transform="translate(0,-108.5)"><use href="#mx136"></use></g><rect width="460" height="60" x="853" y="631.5"></rect></g></g></g></svg></mjx-container> 且 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.439ex;" xmlns="http://www.w3.org/2000/svg" width="1.041ex" height="1.439ex" role="img" focusable="false" viewBox="0 -442 460 636"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx37"></use></g></g></g></svg></mjx-container> 在端点有简单零点时，广义 Koornwinder 基可能以更低阶数达到同一逼近精度。要检验这一判断，应按几何类型分别比较，在固定物理解误差下报告自由度、组装时间、正逆变换时间、线性求解时间、总耗时及数值稳定性。</p>
 <p>下表区分了已有结果与上述推导给出的预期。</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="表格，可横向滚动"><table>
 <thead>
 <tr>
 <th>比较项</th>
@@ -493,7 +493,7 @@ mjx-container[display="true"] + br {
 <td>文献 [1] 证明了稀疏性并给出多个高精度数值算例</td>
 <td>可推导出稀疏离散，但缺少同精度下的直接耗时比较</td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
 <li>J. Yao, M. Fasondini, and S. Olver. <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2606.24423"><em>A sparse spectral method on a class of domains bounded by planar algebraic curves</em></a>. arXiv:2606.24423 (2026).</li>
 <li>S. Olver, A. Townsend, and G. Vasil. <a target="_blank" rel="noopener" href="https://doi.org/10.1137/19M1245888">A sparse spectral method on triangles</a>. <em>SIAM Journal on Scientific Computing</em> 41 (2019).</li>

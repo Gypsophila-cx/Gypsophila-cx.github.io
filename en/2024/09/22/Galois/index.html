@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -214,10 +214,22 @@ mjx-container[display="true"] + br {
     
     <script defer src="/reader.js"></script>
     <nav class="adjacent" aria-label="More posts">
-      <a rel="prev" href="/en/2024/09/22/MeasureTheory/">← Measure Theory</a>
-      <a rel="next" href="/en/2024/10/07/FEMprojs/">Finite Element Projects →</a>
+      <a rel="prev" href="/en/2024/09/22/ModuleTheory/">← Introduction to Module Theory</a>
+      <a rel="next" href="/en/2024/10/07/ChebBasic/">Chebyshev Polynomials →</a>
     </nav>
-    <p class="meta"><a href="/2024/09/22/Galois/#discussion">Discussion on the original post</a></p>
+    
+    <details class="comments" id="discussion"><summary>Discussion</summary>
+    <script>
+      document.querySelector('#discussion').addEventListener('toggle',function(){
+        if(!this.open || this.querySelector('script[src]')) return;
+        const client=document.createElement('script');
+        const attrs=this.querySelector('template').content.firstElementChild.attributes;
+        for(const attr of attrs) client.setAttribute(attr.name,attr.value);
+        this.appendChild(client);
+      });
+    </script>
+    <template><script src="https://giscus.app/client.js" data-repo="Gypsophila-cx/giscus" data-repo-id="R_kgDOLpqKNQ" data-category="Announcements" data-category-id="DIC_kwDOLpqKNc4CeceR" data-mapping="specific" data-term="Galois · en" data-strict="1" data-reactions-enabled="1" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></template>
+    </details>
   </article>
 
 </main>

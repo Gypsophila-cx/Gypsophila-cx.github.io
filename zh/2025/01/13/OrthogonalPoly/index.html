@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -163,7 +163,7 @@ mjx-container[display="true"] + br {
     <div class="prose" lang="zh-CN"><p>正交多项式系的每个次数对应一个多项式，不同次数的多项式关于给定测度相互正交。对 Jacobi 多项式系，微分改变基的参数，乘以自变量使相邻次数发生耦合，换基则将不同参数下的各项转换到同一组基中求和。下文讨论这三种运算如何决定谱离散矩阵的结构。</p>
 <h2 id="经典多项式系"><a href="#经典多项式系" class="headerlink" title="经典多项式系"></a>经典多项式系</h2><p>下表中 Jacobi 权的参数满足 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.439ex;" xmlns="http://www.w3.org/2000/svg" width="9.643ex" height="2.034ex" role="img" focusable="false" viewBox="0 -705 4262.2 899"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g><g data-mml-node="mo" transform="translate(640,0)"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(1084.7,0)"><use href="#mx2"></use></g><g data-mml-node="mo" transform="translate(1928.4,0)"><use href="#mx3"></use></g><g data-mml-node="mo" transform="translate(2984.2,0)"><use href="#mx4"></use></g><g data-mml-node="mn" transform="translate(3762.2,0)"><use href="#mx5"></use></g></g></g></svg></mjx-container>，Laguerre 权的参数满足 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.186ex;" xmlns="http://www.w3.org/2000/svg" width="7.356ex" height="1.692ex" role="img" focusable="false" viewBox="0 -666 3251.6 748"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g><g data-mml-node="mo" transform="translate(917.8,0)"><use href="#mx3"></use></g><g data-mml-node="mo" transform="translate(1973.6,0)"><use href="#mx4"></use></g><g data-mml-node="mn" transform="translate(2751.6,0)"><use href="#mx5"></use></g></g></g></svg></mjx-container>，Gegenbauer 多项式的参数取 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.09ex;" xmlns="http://www.w3.org/2000/svg" width="5.467ex" height="1.661ex" role="img" focusable="false" viewBox="0 -694 2416.6 734"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx6"></use></g><g data-mml-node="mo" transform="translate(860.8,0)"><use href="#mx3"></use></g><g data-mml-node="mn" transform="translate(1916.6,0)"><use href="#mx7"></use></g></g></g></svg></mjx-container>。权函数乘以正的常数不影响正交性。</p>
 <div style="text-align: center; margin-top: 20px;">
-<table style="width: 100%; border-collapse: collapse; text-align: center;">
+<div class="table-scroll" role="region" tabindex="0" aria-label="表格，可横向滚动"><table style="width: 100%; border-collapse: collapse; text-align: center;">
   <thead>
     <tr style="border-top: 2px solid black; border-bottom: 2px solid black;">
       <th style="border-bottom: 2px solid black;">正交多项式</th>
@@ -250,7 +250,7 @@ mjx-container[display="true"] + br {
                 <td colspan="5"></td>
             </tr>
   </tfoot>
-</table>
+</table></div>
 </div>
 
 <p>对非负整数 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.357ex" height="1.025ex" role="img" focusable="false" viewBox="0 -442 600 453"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx15"></use></g></g></g></svg></mjx-container>，升阶乘定义为</p>
@@ -399,7 +399,19 @@ mjx-container[display="true"] + br {
       <a rel="prev" href="/zh/2025/01/13/SpectralGalerkinByShen/">← 高效谱 Galerkin 方法</a>
       <a rel="next" href="/zh/2025/01/13/MPG/">Mortensen 的 Petrov–Galerkin 谱方法 →</a>
     </nav>
-    <p class="meta"><a href="/2025/01/13/OrthogonalPoly/#discussion">前往原文讨论</a></p>
+    
+    <details class="comments" id="discussion"><summary>讨论</summary>
+    <script>
+      document.querySelector('#discussion').addEventListener('toggle',function(){
+        if(!this.open || this.querySelector('script[src]')) return;
+        const client=document.createElement('script');
+        const attrs=this.querySelector('template').content.firstElementChild.attributes;
+        for(const attr of attrs) client.setAttribute(attr.name,attr.value);
+        this.appendChild(client);
+      });
+    </script>
+    <template><script src="https://giscus.app/client.js" data-repo="Gypsophila-cx/giscus" data-repo-id="R_kgDOLpqKNQ" data-category="Announcements" data-category-id="DIC_kwDOLpqKNc4CeceR" data-mapping="specific" data-term="OrthogonalPoly · zh" data-strict="1" data-reactions-enabled="1" data-theme="light" data-lang="zh-CN" data-loading="lazy" crossorigin="anonymous" async></script></template>
+    </details>
   </article>
 
 </main>

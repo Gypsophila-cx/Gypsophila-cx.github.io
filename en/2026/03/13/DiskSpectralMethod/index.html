@@ -12,7 +12,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
 <link rel="icon" type="image/svg+xml" href="/alpha.svg">
-<link rel="stylesheet" href="/academic.css">
+<link rel="stylesheet" href="/academic.css?v=table-3">
 <link rel="stylesheet" href="/css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -238,7 +238,7 @@ mjx-container[display="true"] + br {
 <p>For a common Gaussian shape parameter and a node set unisolvent for the full polynomial space of a given total degree, the flat limit recovers the corresponding polynomial interpolant. This claim does not extend automatically to arbitrary center-dependent widths. As the common shape parameter tends to zero, the columns of the Gaussian interpolation matrix become nearly identical. Algorithms such as RBF–QR change the basis to avoid this loss of numerical independence. With suitable shape parameters, the accuracy can be comparable to that of Chebyshev–Fourier approximations.</p>
 <p>On a regular disk the added expense may outweigh the flexibility of RBFs. Their advantages become clearer with irregular boundaries, scattered or locally refined nodes, and geometries lacking a convenient global parametrization.</p>
 <h2 id="Comparison-of-the-methods"><a href="#Comparison-of-the-methods" class="headerlink" title="Comparison of the methods"></a>Comparison of the methods</h2><p>The table summarizes the preceding estimates. Geometric convergence presumes analyticity in a suitable neighborhood, adequate resolution, and stable evaluation. Smoothness alone does not imply geometric decay.</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll horizontally"><table>
 <thead>
 <tr>
 <th>Method</th>
@@ -297,7 +297,7 @@ mjx-container[display="true"] + br {
 <td><mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="6.373ex" height="2.451ex" role="img" focusable="false" viewBox="0 -833.2 2817 1083.2"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><use href="#mx132"></use></g></g><g data-mml-node="mo" transform="translate(796,0)"><use href="#mx7"></use></g><g data-mml-node="msup" transform="translate(1185,0)"><g data-mml-node="mi"><use href="#mx57"></use></g><g data-mml-node="mn" transform="translate(839.5,363) scale(0.707)"><use href="#mx50"></use></g></g><g data-mml-node="mo" transform="translate(2428,0)"><use href="#mx11"></use></g></g></g></svg></mjx-container> for direct factorization</td>
 <td>Scattered nodes and flexible geometry</td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <p>In the setting studied by Boyd and Yu [1], Zernike polynomials often give high accuracy with few coefficients at modest degrees. Large truncations and repeated transforms can favor parity-restricted Chebyshev–Fourier expansions. Logan–Shepp polynomials simplify particular solutions, Fourier–Bessel modes diagonalize the operator, and conformal mapping permits code reuse. Cylindrical Robert functions are vulnerable to severe ill-conditioning. RBFs are most compelling when the geometry or the nodes make a structured grid inconvenient.</p>
 <h2 id="References"><a href="#References" class="headerlink" title="References"></a>References</h2><ol>
 <li>John P. Boyd, Fu Yu, <em><a target="_blank" rel="noopener" href="https://www.kdocs.cn/l/cf8pzC4tieOC">Comparing seven spectral methods for interpolation and for solving the Poisson equation in a disk: Zernike polynomials, Logan–Shepp ridge polynomials, Chebyshev–Fourier Series, cylindrical Robert functions, Bessel–Fourier expansions, square-to-disk conformal mapping and radial basis functions.</a></em> <em>Journal of Computational Physics</em> 230 (2011), 1408–1438. <a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.jcp.2010.11.011">https://doi.org/10.1016/j.jcp.2010.11.011</a></li>
@@ -322,7 +322,19 @@ mjx-container[display="true"] + br {
       <a rel="prev" href="/en/2026/03/12/AAA/">← The AAA Algorithm</a>
       <a rel="next" href="/en/2026/03/21/RBF/">Radial Basis Function Approximation →</a>
     </nav>
-    <p class="meta"><a href="/2026/03/13/DiskSpectralMethod/#discussion">Discussion on the original post</a></p>
+    
+    <details class="comments" id="discussion"><summary>Discussion</summary>
+    <script>
+      document.querySelector('#discussion').addEventListener('toggle',function(){
+        if(!this.open || this.querySelector('script[src]')) return;
+        const client=document.createElement('script');
+        const attrs=this.querySelector('template').content.firstElementChild.attributes;
+        for(const attr of attrs) client.setAttribute(attr.name,attr.value);
+        this.appendChild(client);
+      });
+    </script>
+    <template><script src="https://giscus.app/client.js" data-repo="Gypsophila-cx/giscus" data-repo-id="R_kgDOLpqKNQ" data-category="Announcements" data-category-id="DIC_kwDOLpqKNc4CeceR" data-mapping="specific" data-term="DiskSpectralMethod · en" data-strict="1" data-reactions-enabled="1" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></template>
+    </details>
   </article>
 
 </main>

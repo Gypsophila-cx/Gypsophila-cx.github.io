@@ -149,7 +149,7 @@ summary {cursor:pointer; color:var(--blue);}
 .prose .figure-images img {margin-inline:0;}
 .hexo-reveal-embed iframe {width:100%;aspect-ratio:16/9;height:auto;border:0;}
 .prose > div:not(.highlight), .prose > figure {max-width:100%;overflow-x:auto;}
-.prose table, .highlight, .prose pre {max-width:100%;overflow-x:auto;display:block;}
+.highlight, .prose pre {max-width:100%;overflow-x:auto;display:block;}
 th,td {text-align:left;vertical-align:top;padding:.35rem .7rem;border-bottom:1px solid var(--line);}
 table {border-collapse:collapse;}
 code, pre, .highlight {font: .91rem/1.65 "Cascadia Mono", Consolas, monospace;}
@@ -224,7 +224,46 @@ mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto
   .floating summary {border:0;padding:.5rem .2rem;}
 }
 @media(max-width:81.999rem){body:has(.floating){padding-bottom:5.25rem;}}
-.prose table:not(.highlight table) {width:fit-content;max-width:100%;margin:1.35rem auto;display:block;overflow-x:auto;}
+/* One scroll area per table, including tables authored in raw HTML. */
+.prose .table-scroll {
+  margin:1.35rem auto; max-width:100%; overflow-x:auto;
+  overscroll-behavior-inline:contain; padding-bottom:.25rem;
+}
+.prose .table-scroll:focus-visible {outline:1px solid var(--blue);outline-offset:2px;}
+.prose .table-scroll > table {
+  display:table; width:auto !important; max-width:none; margin:0 auto;
+  table-layout:auto; overflow:visible; overflow-wrap:normal; word-break:normal;
+}
+.prose .table-scroll :is(th,td) {white-space:normal;}
+.prose .table-scroll mjx-container[jax="SVG"] {
+  max-width:none; width:max-content; min-width:max-content !important;
+  overflow:visible; margin-inline:auto;
+}
+.prose .table-scroll mjx-container[jax="SVG"] > svg {max-width:none !important;max-height:none;}
+.prose .table-scroll mjx-container[jax="SVG"]:not([display="true"]) > svg {height:auto;}
+/* Typeset algorithms with the same text and mathematics as the article. */
+.prose .algorithm {
+  margin:1.6em auto; padding:.7em 0 .55em; border-block:1.3px solid var(--ink);
+  line-height:1.65; font-size:.97em;
+}
+.prose .algorithm .algorithm-name {margin:0 0 .55em; font-size:1.07em;}
+.prose .algorithm .algorithm-data {margin:.24em 0;}
+.algorithm-data strong {margin-inline-end:.35em;}
+.prose .algorithm ol {
+  margin:.65em 0 0; padding:.55em 0 0 2.15em; border-top:1px solid var(--line);
+}
+.prose .algorithm li {margin:.2em 0; padding-left:.25em;}
+.prose .algorithm li::marker {font: .82em var(--sans);color:var(--muted);font-variant-numeric:tabular-nums;}
+.prose .algorithm .indent1 {padding-left:1.45em;}
+.prose .algorithm .indent2 {padding-left:2.65em;}
+.prose .algorithm mjx-container[jax="SVG"][display="true"] {margin:.22em auto !important;}
+.prose .algorithm mjx-container[jax="SVG"]:not([display="true"]) {display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle;}
+.prose .algorithm mjx-container[jax="SVG"] > svg {max-width:none;}
+@media(max-width:480px){
+  .prose .algorithm .indent1 {padding-left:1em;}
+  .prose .algorithm .indent2 {padding-left:1.8em;}
+}
+
 .prose table:not(.highlight table) :is(td,th) {text-align:center;vertical-align:middle;}
 .prose table:not(.highlight table) th {border-top:1px solid var(--ink);}
 .prose table:not(.highlight table) tr:last-child td {border-bottom-color:var(--muted);}
