@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="378" viewBox="0 0 746 378" fill="#233744" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">
+<title>Volterra operators on modes 0 to 16</title>
+<desc>Nonzero coefficients of iterated integration on the left and the Abel integral on the right. Column eight is highlighted in orange.</desc>
+<g transform="translate(46 73)">
+  <text x="144.5" y="-48" font-family="Georgia,serif" font-size="23" font-style="italic">x − y</text>
+  <rect width="289" height="289" fill="#f6f8fb" stroke="#aabac6"/>
+  <rect x="136" width="17" height="289" fill="#fae6cc"/>
+  <path d="M68 0v289M136 0v289M204 0v289M272 0v289M0 68h289M0 136h289M0 204h289M0 272h289" stroke="#dbe3ea" fill="none"/>
+  <path d="M4 4h9v9h-9zM21 4h9v9h-9zM38 4h9v9h-9zM55 4h9v9h-9zM72 4h9v9h-9zM89 4h9v9h-9zM106 4h9v9h-9zM123 4h9v9h-9zM157 4h9v9h-9zM174 4h9v9h-9zM191 4h9v9h-9zM208 4h9v9h-9zM225 4h9v9h-9zM242 4h9v9h-9zM259 4h9v9h-9zM276 4h9v9h-9zM4 21h9v9h-9zM21 21h9v9h-9zM38 21h9v9h-9zM55 21h9v9h-9zM72 21h9v9h-9zM89 21h9v9h-9zM106 21h9v9h-9zM123 21h9v9h-9zM157 21h9v9h-9zM174 21h9v9h-9zM191 21h9v9h-9zM208 21h9v9h-9zM225 21h9v9h-9zM242 21h9v9h-9zM259 21h9v9h-9zM276 21h9v9h-9zM4 38h9v9h-9zM38 38h9v9h-9zM72 38h9v9h-9zM21 55h9v9h-9zM55 55h9v9h-9zM89 55h9v9h-9zM38 72h9v9h-9zM72 72h9v9h-9zM106 72h9v9h-9zM55 89h9v9h-9zM89 89h9v9h-9zM123 89h9v9h-9zM72 106h9v9h-9zM106 106h9v9h-9zM89 123h9v9h-9zM123 123h9v9h-9zM157 123h9v9h-9zM106 140h9v9h-9zM174 140h9v9h-9zM123 157h9v9h-9zM157 157h9v9h-9zM191 157h9v9h-9zM174 174h9v9h-9zM208 174h9v9h-9zM157 191h9v9h-9zM191 191h9v9h-9zM225 191h9v9h-9zM174 208h9v9h-9zM208 208h9v9h-9zM242 208h9v9h-9zM191 225h9v9h-9zM225 225h9v9h-9zM259 225h9v9h-9zM208 242h9v9h-9zM242 242h9v9h-9zM276 242h9v9h-9zM225 259h9v9h-9zM259 259h9v9h-9zM242 276h9v9h-9zM276 276h9v9h-9z" fill="#20577a"/>
+  <path d="M140 4h9v9h-9zM140 21h9v9h-9zM140 106h9v9h-9zM140 140h9v9h-9zM140 174h9v9h-9z" fill="#b14e0b"/>
+  <g font-family="Georgia,serif" font-size="22" font-style="italic"><text x="-24" y="-13">r</text><text x="305" y="-12">ℓ</text></g>
+  <text x="8.5" y="-12">0</text><text x="-23" y="14">0</text>
+  <text x="76.5" y="-12">4</text><text x="-23" y="82">4</text>
+  <text x="144.5" y="-12" fill="#ae4907" font-weight="bold">8</text><text x="-23" y="150">8</text>
+  <text x="212.5" y="-12">12</text><text x="-23" y="218">12</text>
+  <text x="280.5" y="-12">16</text><text x="-23" y="286">16</text>
+</g>
+<g transform="translate(421 73)">
+  <text x="144.5" y="-48" font-family="Georgia,serif" font-size="23" font-style="italic">(x − y)<tspan font-size="16" dy="-8">−1/2</tspan></text>
+  <rect width="289" height="289" fill="#f6f8fb" stroke="#aabac6"/>
+  <rect x="136" width="17" height="289" fill="#fae6cc"/>
+  <path d="M68 0v289M136 0v289M204 0v289M272 0v289M0 68h289M0 136h289M0 204h289M0 272h289" stroke="#dbe3ea" fill="none"/>
+  <path d="M4 4h9v9h-9zM21 4h9v9h-9zM38 4h9v9h-9zM55 4h9v9h-9zM72 4h9v9h-9zM89 4h9v9h-9zM106 4h9v9h-9zM123 4h9v9h-9zM157 4h9v9h-9zM174 4h9v9h-9zM191 4h9v9h-9zM208 4h9v9h-9zM225 4h9v9h-9zM242 4h9v9h-9zM259 4h9v9h-9zM276 4h9v9h-9zM4 21h9v9h-9zM21 21h9v9h-9zM38 21h9v9h-9zM55 21h9v9h-9zM72 21h9v9h-9zM89 21h9v9h-9zM106 21h9v9h-9zM123 21h9v9h-9zM157 21h9v9h-9zM174 21h9v9h-9zM191 21h9v9h-9zM208 21h9v9h-9zM225 21h9v9h-9zM242 21h9v9h-9zM259 21h9v9h-9zM276 21h9v9h-9zM21 38h9v9h-9zM38 38h9v9h-9zM55 38h9v9h-9zM72 38h9v9h-9zM89 38h9v9h-9zM106 38h9v9h-9zM123 38h9v9h-9zM157 38h9v9h-9zM174 38h9v9h-9zM191 38h9v9h-9zM208 38h9v9h-9zM225 38h9v9h-9zM242 38h9v9h-9zM259 38h9v9h-9zM276 38h9v9h-9zM38 55h9v9h-9zM55 55h9v9h-9zM72 55h9v9h-9zM89 55h9v9h-9zM106 55h9v9h-9zM123 55h9v9h-9zM157 55h9v9h-9zM174 55h9v9h-9zM191 55h9v9h-9zM208 55h9v9h-9zM225 55h9v9h-9zM242 55h9v9h-9zM259 55h9v9h-9zM276 55h9v9h-9zM55 72h9v9h-9zM72 72h9v9h-9zM89 72h9v9h-9zM106 72h9v9h-9zM123 72h9v9h-9zM157 72h9v9h-9zM174 72h9v9h-9zM191 72h9v9h-9zM208 72h9v9h-9zM225 72h9v9h-9zM242 72h9v9h-9zM259 72h9v9h-9zM276 72h9v9h-9zM72 89h9v9h-9zM89 89h9v9h-9zM106 89h9v9h-9zM123 89h9v9h-9zM157 89h9v9h-9zM174 89h9v9h-9zM191 89h9v9h-9zM208 89h9v9h-9zM225 89h9v9h-9zM242 89h9v9h-9zM259 89h9v9h-9zM276 89h9v9h-9zM89 106h9v9h-9zM106 106h9v9h-9zM123 106h9v9h-9zM157 106h9v9h-9zM174 106h9v9h-9zM191 106h9v9h-9zM208 106h9v9h-9zM225 106h9v9h-9zM242 106h9v9h-9zM259 106h9v9h-9zM276 106h9v9h-9zM106 123h9v9h-9zM123 123h9v9h-9zM157 123h9v9h-9zM174 123h9v9h-9zM191 123h9v9h-9zM208 123h9v9h-9zM225 123h9v9h-9zM242 123h9v9h-9zM259 123h9v9h-9zM276 123h9v9h-9zM123 140h9v9h-9zM157 140h9v9h-9zM174 140h9v9h-9zM191 140h9v9h-9zM208 140h9v9h-9zM225 140h9v9h-9zM242 140h9v9h-9zM259 140h9v9h-9zM276 140h9v9h-9zM157 157h9v9h-9zM174 157h9v9h-9zM191 157h9v9h-9zM208 157h9v9h-9zM225 157h9v9h-9zM242 157h9v9h-9zM259 157h9v9h-9zM276 157h9v9h-9zM157 174h9v9h-9zM174 174h9v9h-9zM191 174h9v9h-9zM208 174h9v9h-9zM225 174h9v9h-9zM242 174h9v9h-9zM259 174h9v9h-9zM276 174h9v9h-9zM174 191h9v9h-9zM191 191h9v9h-9zM208 191h9v9h-9zM225 191h9v9h-9zM242 191h9v9h-9zM259 191h9v9h-9zM276 191h9v9h-9zM191 208h9v9h-9zM208 208h9v9h-9zM225 208h9v9h-9zM242 208h9v9h-9zM259 208h9v9h-9zM276 208h9v9h-9zM208 225h9v9h-9zM225 225h9v9h-9zM242 225h9v9h-9zM259 225h9v9h-9zM276 225h9v9h-9zM225 242h9v9h-9zM242 242h9v9h-9zM259 242h9v9h-9zM276 242h9v9h-9zM242 259h9v9h-9zM259 259h9v9h-9zM276 259h9v9h-9zM259 276h9v9h-9zM276 276h9v9h-9z" fill="#20577a"/>
+  <path d="M140 4h9v9h-9zM140 21h9v9h-9zM140 38h9v9h-9zM140 55h9v9h-9zM140 72h9v9h-9zM140 89h9v9h-9zM140 106h9v9h-9zM140 123h9v9h-9zM140 140h9v9h-9zM140 157h9v9h-9z" fill="#b14e0b"/>
+  <g font-family="Georgia,serif" font-size="22" font-style="italic"><text x="-24" y="-13">r</text><text x="305" y="-12">ℓ</text></g>
+  <text x="8.5" y="-12">0</text><text x="-23" y="14">0</text>
+  <text x="76.5" y="-12">4</text><text x="-23" y="82">4</text>
+  <text x="144.5" y="-12" fill="#ae4907" font-weight="bold">8</text><text x="-23" y="150">8</text>
+  <text x="212.5" y="-12">12</text><text x="-23" y="218">12</text>
+  <text x="280.5" y="-12">16</text><text x="-23" y="286">16</text>
+</g>
+</svg>
