@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-03 · αₙ</title>
+<meta name="description" content="数值分析、快速算法与科学计算">
+<link rel="canonical" href="https://chenx.space/zh/archives/2026/03/">
+
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/archives/2026/03/">
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/archives/2026/03/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/zh/" aria-label="αₙ · 首页">α<sub>n</sub></a>
+  <nav aria-label="主导航">
+    
+      <a href="/zh/" >文章</a>
+    
+      <a href="/zh/tags/" >主题</a>
+    
+      <a href="/zh/archives/" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="/en/archives/2026/03/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <h1>2026-03</h1>
+  <label class="search">检索文章<input type="search" placeholder="输入标题、摘要或主题"></label>
+  <p hidden id="no-results">未找到匹配的文章。</p>
+  
+  <section class="year"><h2>2026</h2>
+    <div class="row" id="note-0" data-find="正方形上的函数逼近 Function Approximation on Squares 从连续 Gauss 消元推导自适应低秩逼近，区分分离秩与各坐标方向的多项式次数。 Continuous Gaussian elimination gives an adaptive approximation in which separation rank and polynomial resolution play distinct roles. Scientific Computing 科学计算">
+      <time datetime="2026-03-29">03-29</time><a href="/2026/03/29/ApproxOnSquare/">正方形上的函数逼近</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="径向基函数逼近 Radial Basis Function Approximation 分析高斯基函数的形状参数对条件数的影响，并估计截断奇异值分解后的最小二乘残差。 The Gaussian shape parameter controls conditioning. A truncated SVD gives a residual bound for oversampled least squares. Scientific Computing 科学计算 High-Dimensional Problems 高维问题">
+      <time datetime="2026-03-21">03-21</time><a href="/2026/03/21/RBF/">径向基函数逼近</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="圆盘上的谱方法 Spectral Methods on the Disk 以插值和 Poisson 方程为例，比较七种圆盘谱方法对原点正则性与边界条件的处理。 A comparison of seven spectral methods for interpolation and the Poisson equation on the disk focuses on regularity at the origin and boundary conditions. Spectral Method 谱方法 High-Dimensional Problems 高维问题">
+      <time datetime="2026-03-13">03-13</time><a href="/2026/03/13/DiskSpectralMethod/">圆盘上的谱方法</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="AAA 有理逼近算法 The AAA Algorithm 推导重心有理逼近中的贪心选点与权重更新，区分线性化残差、样本误差和区域上的一致误差。 Greedy support selection and barycentric weight updates distinguish the linearized residual from the sample error and the uniform approximation error. Rational Approximation 有理逼近">
+      <time datetime="2026-03-12">03-12</time><a href="/2026/03/12/AAA/">AAA 有理逼近算法</a>
+    </div>
+  
+    <div class="row" id="note-4" data-find="振荡微分方程 Oscillatory Differential Equations 用 Riccati 方程计算高频区间的相位导数，再以 Appell 方程延拓至低频区间。 A Riccati equation determines the phase derivative in high-frequency regions, and Appell’s equation continues the representation into low-frequency regions. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-03-08">03-08</time><a href="/2026/03/08/OscillatoryDE/">振荡微分方程</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

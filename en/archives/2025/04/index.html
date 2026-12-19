@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2025-04 · αₙ</title>
+<meta name="description" content="Numerical analysis, fast algorithms and scientific computing">
+<link rel="canonical" href="https://chenx.space/en/archives/2025/04/">
+
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/archives/2025/04/">
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/archives/2025/04/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/en/" aria-label="αₙ · Home">α<sub>n</sub></a>
+  <nav aria-label="Navigation">
+    
+      <a href="/en/" >Posts</a>
+    
+      <a href="/en/tags/" >Topics</a>
+    
+      <a href="/en/archives/" >Archive</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">About</a>
+    <a class="switch" href="/zh/archives/2025/04/" lang="zh-CN" hreflang="zh-CN" aria-label="切换至中文">中文</a>
+  </nav>
+</header>
+<main>
+
+  <h1>2025-04</h1>
+  <label class="search">Find posts<input type="search" placeholder="Search titles, abstracts or topics"></label>
+  <p hidden id="no-results">No matching posts.</p>
+  
+  <section class="year"><h2>2025</h2>
+    <div class="row" id="note-0" data-find="非线性守恒律的数值方法 Numerical Methods for Nonlinear Conservation Laws 以周期 Burgers 方程为例，比较有限体积法、有限差分法与间断 Galerkin 法中的界面通量及重构方式。 The periodic Burgers equation illustrates flux construction and reconstruction in finite volume, finite difference and discontinuous Galerkin methods. Scientific Computing Scientific Computing">
+      <time datetime="2025-04-29">04-29</time><a href="/2025/04/29/NonlinearEqn_Method/">Numerical Methods for Nonlinear Conservation Laws</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="非线性守恒律的弱解与熵条件 Weak Solutions and Entropy Conditions for Nonlinear Conservation Laws 从激波管问题与特征线相交出发，讨论激波速度、弱解的非唯一性和熵条件。 The shock tube and crossing characteristics motivate shock speeds, nonuniqueness of weak solutions and entropy conditions. Scientific Computing Scientific Computing">
+      <time datetime="2025-04-29">04-29</time><a href="/2025/04/29/NonlinearEqn_Theory/">Weak Solutions and Entropy Conditions for Nonlinear Conservation Laws</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="卷积算子的谱逼近 Spectral Approximation of Convolution Operators 考察积分区间对卷积算子秩结构的影响，比较 Fourier 延拓与 Legendre 系数矩阵。 The integration interval affects the rank of a convolution operator and the choice between Fourier extensions and Legendre coefficient matrices. Scientific Computing Scientific Computing">
+      <time datetime="2025-04-07">04-07</time><a href="/2025/04/07/Convolution/">Spectral Approximation of Convolution Operators</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">Back to top ↑</a></footer>
+</body></html>

@@ -1,817 +1,190 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="Hexo Theme Redefine">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习笔记 · αₙ</title>
+<meta name="description" content="数值分析、快速算法与科学计算">
+<link rel="canonical" href="https://chenx.space/zh/categories/Study/">
+
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/categories/Study/">
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/categories/Study/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/zh/" aria-label="αₙ · 首页">α<sub>n</sub></a>
+  <nav aria-label="主导航">
     
+      <a href="/zh/" >文章</a>
     
-        <meta name="description" content="Blog of a student who is learning to be a better person.">
+      <a href="/zh/tags/" >主题</a>
     
-    <meta name="author" content="Gypsophila">
+      <a href="/zh/archives/" >归档</a>
     
-    <!-- Completely eliminate flash of wrong theme -->
-    <script>
-        (function() {
-            const THEME_KEY = "REDEFINE-THEME-STATUS";
-            const DARK = "dark", LIGHT = "light";
-            
-            // Get preferred theme
-            function getTheme() {
-                try {
-                    const saved = localStorage.getItem(THEME_KEY);
-                    if (saved) {
-                        const { isDark } = JSON.parse(saved);
-                        return isDark ? DARK : LIGHT;
-                    }
-                } catch (e) {}
-                
-                return matchMedia("(prefers-color-scheme: dark)").matches ? DARK : LIGHT;
-            }
-            
-            // Apply theme to document
-            function applyTheme(theme) {
-                const isDark = theme === DARK;
-                const root = document.documentElement;
-                
-                // Set classes for compatibility
-                root.classList.add(theme);
-                root.classList.remove(isDark ? LIGHT : DARK);
-                root.style.colorScheme = theme;
-            }
-            
-            // Initial application
-            const theme = getTheme();
-            applyTheme(theme);
-            
-            // Listen for system preference changes
-            matchMedia("(prefers-color-scheme: dark)").addEventListener("change", ({ matches }) => {
-                // Only update if using system preference (no localStorage entry)
-                if (!localStorage.getItem(THEME_KEY)) {
-                    applyTheme(matches ? DARK : LIGHT);
-                }
-            });
-            
-            // Set body classes ASAP (before DOMContentLoaded)
-            (function() {
-                const addBodyClass = () => {
-                    const b = document.body;
-                    if (!b) return false;
-                    b.classList.add(theme + "-mode");
-                    return true;
-                };
-
-                // Try immediately
-                if (addBodyClass()) return;
-
-                // Observe until body exists
-                const mo = new MutationObserver(() => {
-                    if (addBodyClass()) mo.disconnect();
-                });
-                mo.observe(document.documentElement, { childList: true, subtree: true });
-            })();
-        })();
-    </script>
-    
-    <!-- preconnect -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    
-        
-        
-        
-    
-    <!--- Seo Part-->
-    
-    <link rel="canonical" href="https://gypsophila-cx.github.io/categories/study/"/>
-    <meta name="robots" content="index,follow">
-    <meta name="googlebot" content="index,follow">
-    <meta name="revisit-after" content="1 days">
-    
-    
-    
-    <!--- Icon Part-->
-    <link rel="icon" type="image/png" href="/img/heart.png" sizes="192x192">
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/heart.png">
-    <meta name="theme-color" content="#A31F34">
-    <link rel="shortcut icon" href="/img/heart.png">
-    <!--- Page Info-->
-    
-    <title>
-        
-            Category: Study | ALL YOU NEED IS LOVE
-        
-    </title>
-
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fonts/Chillax/chillax.css">
-
-    <!--- Inject Part-->
-    
-        
-            
-    
-            
-    
-            
-                
-                    <link rel="stylesheet" href="/css/reveal-embed.css">
-                
-    
-            
-                
-                    <link rel="stylesheet" href="/css/slide-post.css">
-                
-    
-
-    
-<link rel="stylesheet" href="/css/style.css">
-
-
-    
-        
-<link rel="stylesheet" href="/css/build/tailwind.css">
-
-    
-
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fonts/GeistMono/geist-mono.css">
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fonts/Geist/geist.css">
-    <!--- Font Part-->
-    
-        <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    
-    
-        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
-    
-    
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
-    
-    
-        <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    
-    
-    
-
-    <script id="hexo-configurations">
-    window.config = {"hostname":"gypsophila-cx.github.io","root":"/","language":"en"};
-    window.theme = {"articles":{"style":{"font_size":"16px","line_height":1.5,"image_border_radius":"14px","image_alignment":"center","image_caption":false,"link_icon":true,"delete_mask":false,"title_alignment":"center","headings_top_spacing":{"h1":"5rem","h2":"4rem","h3":"2.8rem","h4":"2.5rem","h5":"2.2rem","h6":"2rem"}},"word_count":{"enable":true,"count":true,"min2read":true},"author_label":{"enable":false,"auto":false,"list":["Lv0","Lv1","Lv2"]},"code_block":{"copy":true,"style":"simple","highlight_theme":{"light":"github","dark":"vs2015"},"font":{"enable":true,"family":"JetBrains Mono","url":"https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"}},"toc":{"enable":true,"max_depth":6,"number":false,"expand":true,"init_open":true},"copyright":{"enable":true,"default":"cc_by_nc_sa"},"lazyload":true,"pangu_js":false,"recommendation":{"enable":false,"title":"推荐阅读","limit":3,"mobile_limit":2,"placeholder":"/images/wallhaven-wqery6-light.webp","skip_dirs":[]}},"colors":{"primary":"#A31F34","secondary":"#A31F34","default_mode":"light"},"global":{"fonts":{"chinese":{"enable":true,"family":"Noto Sans SC","url":"https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"},"english":{"enable":true,"family":"Libre Baskerville","url":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"},"title":{"enable":false,"family":null,"url":null}},"content_max_width":"1000px","sidebar_width":"210px","hover":{"shadow":false,"scale":false},"scroll_progress":{"bar":false,"percentage":false},"website_counter":{"url":"https://cn.vercount.one/js","enable":false,"site_pv":true,"site_uv":true,"post_pv":true},"single_page":true,"preloader":false,"side_tools":{"gear_rotation":false,"auto_expand":false},"open_graph":{"enable":false},"google_analytics":{"enable":false,"id":null}},"home_banner":{"enable":true,"style":"fixed","image":{"light":"/img/radon.png","dark":"https://pic.imgdb.cn/item/67109e53d29ded1a8ce5aef1.png"},"title":"All You Need Is Love","subtitle":{"text":[],"hitokoto":{"enable":false,"show_author":false,"api":"https://v1.hitokoto.cn"},"typing_speed":100,"backing_speed":80,"starting_delay":500,"backing_delay":1500,"loop":true,"smart_backspace":true},"text_color":{"light":"#000000","dark":"#FFFFFF"},"text_style":{"title_size":"3.5rem","subtitle_size":"1.5rem","line_height":1.2},"custom_font":{"enable":true,"family":"Libre Baskerville","url":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"},"social_links":{"enable":false,"style":"default","links":[],"qrs":[]}},"plugins":{"feed":{"enable":false},"aplayer":{"enable":false,"type":"fixed","audios":[{"name":null,"artist":null,"url":null,"cover":null,"lrc":null}]},"mermaid":{"enable":false,"version":"9.3.0","theme":{"light":"default","dark":"dark"}}},"version":"2.9.0","navbar":{"auto_hide":true,"color":{"left":"#BDB76B","right":"#708090","transparency":20},"width":{"home":"1200px","pages":"1200px"},"links":{"Home":{"path":"/","icon":"fa-regular fa-house"},"Archives":{"path":"/archives","icon":"fa-regular fa-archive","tags":null},"Tags":{"icon":"fa-solid fa-tags","path":"/tags/"},"Categories":{"icon":"fa-solid fa-folder","path":"/categories/"},"CV":{"icon":"fa-solid fa-user","path":"https://profile.chenx.space"}},"search":{"enable":false,"preload":false}},"page_templates":{"friends_column":2,"tags_style":"blur","masonry":{"batch_size":12,"initial_batch_size":24}},"home":{"sidebar":{"enable":true,"position":"left","first_item":"menu","announcement":"","show_on_mobile":true,"links":{"Archives":{"path":"/archives","icon":"fa-regular fa-archive"},"Tags":{"path":"/tags","icon":"fa-regular fa-tags"},"Categories":{"path":"/categories","icon":"fa-regular fa-folder"}}},"article_date_format":"auto","excerpt_length":200,"categories":{"enable":true,"limit":3},"tags":{"enable":true,"limit":3}},"footer":{"runtime":true,"icon":"","start":"2024/4/4 16:00:00","statistics":true,"customize":"wir müssen wissen, wir werden wissen","icp":{"enable":false,"number":null,"url":null}},"footerStart":"2024/4/4 16:00:00","mermaid":{"style":{"light":"default","dark":"dark"}}};
-    window.lang_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
-    window.i18n = {"search":"Search...","toc":"On this page","prev":"Prev","next":"Next","prev_posts":"Prev posts","next_posts":"Next posts","page":"Page %d","recent_posts":"Recent Posts","share":"Share","powered_by":"POWERED BY %s","theme":"THEME","rss_feed":"RSS Feed","category":"Category","categories":"Categories","tag":"Tag","tags":"Tags","post":"Post","posts":"Posts","tagcloud":"Tag Cloud","comment":"Comment","comments":"Comments","home":"Home","archive":"Archive","archives":"Archives","top":"TOP","sticky":"Sticky","go-back-home":"Go Back Home","masonry_loading":"Loading photos...","image_viewer":"Image viewer","close":"Close","exif":{"title":"EXIF","cards":{"camera":"Camera","lens":"Lens","exposure":"Exposure","other":"Other"},"fields":{"make":"Brand","model":"Model","date_taken":"Date taken","lens_model":"Lens","focal_length":"Focal length","focus_mode":"Focus mode","shutter":"Shutter","aperture":"Aperture","iso":"ISO","exposure_program":"Exposure program","exposure_compensation":"Exposure compensation","metering_mode":"Metering mode","flash":"Flash","white_balance":"White balance","latitude":"Latitude","longitude":"Longitude","altitude":"Altitude"},"status":{"loading":"Loading...","no_exif":"No EXIF available","library_missing":"EXIF library not loaded","image_source_missing":"Image source unavailable","unavailable":"EXIF unavailable (blocked by CORS or missing metadata)","flag_unavailable":"EXIF unavailable"}},"about":"About","changelog":"Changelog","links":"Links","link":"Link","friends":"Friends","friend":"Friend","timeline":"Timeline","shuoshuo":"Shuoshuo","bookmarks":"Bookmarks","site_uv":"VISITOR COUNT","site_pv":"TOTAL PAGE VIEWS","read_more":"Read more","wordcount":"Words","min2read":"Mins","status":"Status","runtime":"Blog up for","days":"days","hours":"hrs","minutes":"Min","seconds":"Sec","optimized_by":"and Optimized by Evan","rights":"All Rights Reserved","site_posts":"%s posts in total","site_wordcount":"%s words in total","copyright":{"author":"Author","title":"Title","link":"Link","create_time":"Created at","update_time":"Updated at","license_title":"License","license_content":"This work is licensed under %s.","all_rights_reserved":"All Rights Reserved &#169; %s","public_domain":"This work is in the public domain."},"ago":{"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"},"create_time":"Created","update_time":"Updated","expired":"This post is written %s days ago, and the content may not be up to date."};
-    window.data = {"masonry":false};
-  </script>
-    
-    <!--- Fontawesome Part-->
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fontawesome/fontawesome.min.css">
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fontawesome/brands.min.css">
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fontawesome/solid.min.css">
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/fontawesome/regular.min.css">
-    
-    
-    
-    
-<meta name="generator" content="Hexo 7.1.1"><link rel="alternate" href="/atom.xml" title="All you need is Love" type="application/atom+xml">
-</head>
-
-
-<body>
-	<div class="progress-bar-container">
-	
-
-	
-	<span class="pjax-progress-bar"></span>
-	<!--        <span class="swup-progress-icon">-->
-	<!--            <i class="fa-solid fa-circle-notch fa-spin"></i>-->
-	<!--        </span>-->
-	
-</div>
-
-<main class="page-container" id="swup">
-
-	
-
-	<div class="main-content-container flex flex-col justify-between min-h-dvh">
-		<div class="main-content-header">
-			<header class="navbar-container px-6 md:px-12">
-    <div class="navbar-content transition-navbar ">
-        <div class="left">
-            
-                <a class="logo-image h-8 w-8 sm:w-10 sm:h-10 mr-3" href="/">
-                    <img src="/img/heart.png" class="w-full h-full rounded-xs">
-                </a>
-            
-            <a class="logo-title" href="/">
-                
-                ALL YOU NEED IS LOVE
-                
-            </a>
-        </div>
-
-        <div class="right">
-            <!-- PC -->
-            <div class="desktop">
-                <ul class="navbar-list">
-                    
-                        
-                            
-
-                            <li class="navbar-item">
-                                <!-- Menu -->
-                                <a class=""
-                                   href="/"
-                                        >
-                                    <i class="fa-regular fa-house fa-fw"></i>
-                                    HOME
-                                    
-                                </a>
-
-                                <!-- Submenu -->
-                                
-                            </li>
-                    
-                        
-                            
-
-                            <li class="navbar-item">
-                                <!-- Menu -->
-                                <a class=""
-                                   href="/archives"
-                                        >
-                                    <i class="fa-regular fa-archive fa-fw"></i>
-                                    ARCHIVES
-                                    
-                                </a>
-
-                                <!-- Submenu -->
-                                
-                            </li>
-                    
-                        
-                            
-
-                            <li class="navbar-item">
-                                <!-- Menu -->
-                                <a class=""
-                                   href="/tags/"
-                                        >
-                                    <i class="fa-solid fa-tags fa-fw"></i>
-                                    TAGS
-                                    
-                                </a>
-
-                                <!-- Submenu -->
-                                
-                            </li>
-                    
-                        
-                            
-
-                            <li class="navbar-item">
-                                <!-- Menu -->
-                                <a class="active"
-                                   href="/categories/"
-                                        >
-                                    <i class="fa-solid fa-folder fa-fw"></i>
-                                    CATEGORIES
-                                    
-                                </a>
-
-                                <!-- Submenu -->
-                                
-                            </li>
-                    
-                        
-                            
-
-                            <li class="navbar-item">
-                                <!-- Menu -->
-                                <a class=""
-                                   target="_blank" rel="noopener" href="https://profile.chenx.space"
-                                        >
-                                    <i class="fa-solid fa-user fa-fw"></i>
-                                    CV
-                                    
-                                </a>
-
-                                <!-- Submenu -->
-                                
-                            </li>
-                    
-                    
-                </ul>
-            </div>
-            <!-- Mobile -->
-            <div class="mobile">
-                
-                <div class="icon-item navbar-bar">
-                    <div class="navbar-bar-middle"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Mobile sheet -->
-    <div class="navbar-drawer h-dvh w-full absolute top-0 left-0 bg-background-color flex flex-col justify-between">
-        <ul class="drawer-navbar-list flex flex-col px-4 justify-center items-start">
-            
-                
-                    
-
-                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
-                        
-                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
-                           href="/"
-                        >
-                            <span>
-                                HOME
-                            </span>
-                            
-                                <i class="fa-regular fa-house fa-sm fa-fw"></i>
-                            
-                        </a>
-                        
-
-                        
-                    </li>
-            
-                
-                    
-
-                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
-                        
-                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
-                           href="/archives"
-                        >
-                            <span>
-                                ARCHIVES
-                            </span>
-                            
-                                <i class="fa-regular fa-archive fa-sm fa-fw"></i>
-                            
-                        </a>
-                        
-
-                        
-                    </li>
-            
-                
-                    
-
-                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
-                        
-                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
-                           href="/tags/"
-                        >
-                            <span>
-                                TAGS
-                            </span>
-                            
-                                <i class="fa-solid fa-tags fa-sm fa-fw"></i>
-                            
-                        </a>
-                        
-
-                        
-                    </li>
-            
-                
-                    
-
-                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
-                        
-                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full active"
-                           href="/categories/"
-                        >
-                            <span>
-                                CATEGORIES
-                            </span>
-                            
-                                <i class="fa-solid fa-folder fa-sm fa-fw"></i>
-                            
-                        </a>
-                        
-
-                        
-                    </li>
-            
-                
-                    
-
-                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
-                        
-                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
-                           target="_blank" rel="noopener" href="https://profile.chenx.space"
-                        >
-                            <span>
-                                CV
-                            </span>
-                            
-                                <i class="fa-solid fa-user fa-sm fa-fw"></i>
-                            
-                        </a>
-                        
-
-                        
-                    </li>
-            
-
-            
-            
-                
-                    
-                    
-                    
-            
-        </ul>
-
-        <div class="statistics flex justify-around my-2.5">
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
-        <div class="label text-third-text-color text-sm">Tags</div>
-    </a>
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">5</div>
-        <div class="label text-third-text-color text-sm">Categories</div>
-    </a>
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">65</div>
-        <div class="label text-third-text-color text-sm">Posts</div>
-    </a>
-</div>
-    </div>
-
-    <div class="window-mask"></div>
-
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="/en/categories/Study/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
 </header>
+<main>
 
-
-		</div>
-
-		<div class="main-content-body transition-fade-up">
-			
-
-			<div class="main-content">
-				<div class="page-template-container">
-	
-
-	
-	<div class="category-name">
-    <i class="fa-solid fa-folder"></i>&nbsp;Study
-</div>
-<div class="category-post-list">
-    
-<div class="archive-list-container">
-    
-        <section class="archive-item mb-spacing-unit last:mb-0">
-            <div class="archive-item-header flex flex-row items-center mb-2">
-                <span class="archive-year font-semibold text-3xl mr-2">2026</span>
-                <span class="archive-year-post-count text-xs md:text-sm font-bold rounded-small bg-third-background-color py-[2px] px-[10px] border border-border-color">10</span>
-            </div>
-            
-            <ul class="article-list pl-0 md:pl-8 text-lg leading-[1.5]">
-                
-                    
-                    
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='11-04'>
-                    
-                    <a href="/2026/11/04/HierarchicalMat/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Hierarchical Matrices</span>
-                    </a>
-                    
-                
-                    
-                    
-                    <a href="/2026/11/04/Butterfly/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Butterfly Algorithm</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='10-17'>
-                    
-                    <a href="/2026/10/17/SphericalHarmonic/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Spherical harmonic transform</span>
-                    </a>
-                    
-                
-                    
-                    
-                    <a href="/2026/10/17/DiskAndSphere/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Computation on disk and sphere</span>
-                    </a>
-                    
-                
-                    
-                    
-                    <a href="/2026/10/17/DomainBoundedByCurves/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Spectral method on domains bounded by planar curves</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='07-25'>
-                    
-                    <a href="/2026/07/25/VolterraIntegralEqn/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Volterra Integral Equations</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='03-29'>
-                    
-                    <a href="/2026/03/29/ApproxOnSquare/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Function Approximation on Squares</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='02-05'>
-                    
-                    <a href="/2026/02/05/LaplaceTransform/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Laplace Transform and its Inversion</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='01-29'>
-                    
-                    <a href="/2026/01/29/Quadrature/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Clenshaw–Curtis &amp; Gauss Quadrature</span>
-                    </a>
-                    
-                
-                    
-                    
-                        
-                            </li>
-                         <!-- Close the previous LI if not the first item -->
-                        <li class="article-item space-y-2 px-6 pt-10 pb-2 text-xl relative border-l-2 border-border-color" date-is='01-28'>
-                    
-                    <a href="/2026/01/28/Clenshaw/" class="block w-fit">
-                        <span class="article-title my-0.5 text-2xl">Clenshaw Algorithm</span>
-                    </a>
-                    
-                
-                </li> <!-- Ensure the last item is properly closed -->
-            </ul>
-        </section>
-    
-</div>
-</div>
-
-	
-
-	<div class="page-template-content markdown-body">
-		
-
-		
-	</div>
-
-	<div class="page-template-comments">
-		
-	</div>
-</div>
-
-<div class="paginator">
-	<span class="page-number current">1</span><a class="page-number" href="/categories/Study/page/2/">2</a><a class="page-number" href="/categories/Study/page/3/">3</a><a class="page-number" href="/categories/Study/page/4/">4</a><a class="extend next" rel="next" href="/categories/Study/page/2/"><i class="fa-regular fa-angle-right"></i></a>
-</div>
+  <h1>学习笔记</h1>
+  <label class="search">检索文章<input type="search" placeholder="输入标题、摘要或主题"></label>
+  <p hidden id="no-results">未找到匹配的文章。</p>
   
-			</div>
-
-			
-		</div>
-
-		<div class="main-content-footer">
-			<footer class="footer mt-5 py-5 h-auto text-base text-third-text-color relative border-t-2 border-t-border-color">
-    <div class="info-container py-3 text-center">
-        
-            <div class="customize-info my-1">wir müssen wissen, wir werden wissen</div>
-        
-        <div class="text-center">
-            &copy;
-            
-              <span>2024</span>
-              -
-            
-            2026&nbsp;&nbsp;<i class="fa-regular fa-computer-classic"></i>&nbsp;&nbsp;<a href="/">Gypsophila</a>
-            
-                
-                <p class="post-count space-x-0.5">
-                    <span>
-                        65 posts in total
-                    </span>
-                    
-                </p>
-            
-        </div>
-        
-        <div class="relative text-center lg:absolute lg:left-[20px] lg:top-1/2 lg:-translate-y-1/2 lg:text-left">
-            <span class="lg:block text-sm">POWERED BY <?xml version="1.0" encoding="utf-8"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg class="relative top-[2px] inline-block align-baseline" version="1.1" id="圖層_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1rem" height="1rem" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve"><path fill="#0E83CD" d="M256.4,25.8l-200,115.5L56,371.5l199.6,114.7l200-115.5l0.4-230.2L256.4,25.8z M349,354.6l-18.4,10.7l-18.6-11V275H200v79.6l-18.4,10.7l-18.6-11v-197l18.5-10.6l18.5,10.8V237h112v-79.6l18.5-10.6l18.5,10.8V354.6z"/></svg><a target="_blank" class="text-base" href="https://hexo.io">Hexo</a></span>
-            <span class="text-sm lg:block">THEME&nbsp;<a class="text-base" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v2.9.0</a></span>
-        </div>
-        
-        
-            <div>
-                Blog up for <span class="odometer" id="runtime_days" ></span> days <span class="odometer" id="runtime_hours"></span> hrs <span class="odometer" id="runtime_minutes"></span> Min <span class="odometer" id="runtime_seconds"></span> Sec
-            </div>
-        
-        
-            <script data-swup-reload-script>
-                try {
-                    function odometer_init() {
-                    const elements = document.querySelectorAll('.odometer');
-                    elements.forEach(el => {
-                        new Odometer({
-                            el,
-                            format: '( ddd).dd',
-                            duration: 200
-                        });
-                    });
-                    }
-                    odometer_init();
-                } catch (error) {}
-            </script>
-        
-        
-            
-                
-        
-                
-        
-                
-
-                    
-                        <script data-swup-reload-script src="/js/slide-post-manifest.js"></script>
-                    
-        
-                
-
-                    
-                        <script data-swup-reload-script src="/js/slide-post-style.js"></script>
-                    
-        
-        
-    </div>  
-</footer>
-		</div>
-	</div>
-
-	
-
-	<div class="right-side-tools-container">
-		<div class="side-tools-container">
-	<ul class="hidden-tools-list">
-		<li class="right-bottom-tools tool-font-adjust-plus flex justify-center items-center">
-			<i class="fa-regular fa-magnifying-glass-plus"></i>
-		</li>
-
-		<li class="right-bottom-tools tool-font-adjust-minus flex justify-center items-center">
-			<i class="fa-regular fa-magnifying-glass-minus"></i>
-		</li>
-
-		<li class="right-bottom-tools tool-dark-light-toggle flex justify-center items-center">
-			<i class="fa-regular fa-moon"></i>
-		</li>
-
-		<!-- rss -->
-		
-
-		
-		<li class="right-bottom-tools tool-scroll-to-top flex justify-center items-center">
-			<i class="fa-regular fa-arrow-up"></i>
-		</li>
-		
-
-		<li class="right-bottom-tools tool-scroll-to-bottom flex justify-center items-center">
-			<i class="fa-regular fa-arrow-down"></i>
-		</li>
-	</ul>
-
-	<ul class="visible-tools-list">
-		<li class="right-bottom-tools toggle-tools-list flex justify-center items-center">
-			<i class="fa-regular fa-cog "></i>
-		</li>
-		
-		
-	</ul>
-</div>
-	</div>
-
-	<div class="image-viewer-container" role="dialog" aria-modal="true" aria-label="Image viewer">
-	<button class="image-viewer-close" type="button" aria-label="Close">
-		<i class="fa-solid fa-xmark"></i>
-	</button>
-	<button class="image-viewer-prev" type="button" aria-label="Prev">
-		<i class="fa-solid fa-chevron-left"></i>
-	</button>
-	<div class="image-viewer-frame">
-		<img src="" alt="">
-	</div>
-	<div class="image-viewer-exif-panel hidden absolute left-1/2 bottom-20 -translate-x-1/2 w-[min(92vw,420px)] max-h-[60vh] overflow-hidden rounded-2xl bg-background-color-transparent-80 p-4 text-left shadow-redefine-flat backdrop-blur-md" role="dialog" aria-label="EXIF" aria-hidden="true">
-		<div class="flex items-center justify-between mb-3">
-			<span class="text-sm font-semibold text-first-text-color">EXIF</span>
-			<button class="image-viewer-exif-close flex h-8 w-8 items-center justify-center rounded-full bg-background-color-transparent-80 text-first-text-color transition hover:bg-background-color-transparent-40" type="button" aria-label="Close">
-				<i class="fa-solid fa-xmark text-[0.65rem]"></i>
-			</button>
-		</div>
-		<div class="image-viewer-exif-cards grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[50vh] overflow-y-auto pr-1 scrollbar-hide"></div>
-		<template class="image-viewer-exif-card-template">
-			<div class="rounded-lg bg-background-color-transparent-40 px-3 py-2">
-				<div class="image-viewer-exif-card-header flex items-center gap-2 mb-1">
-					<i class="image-viewer-exif-card-icon fa-solid fa-circle-info text-xs text-third-text-color"></i>
-					<div class="image-viewer-exif-card-title text-xs font-semibold text-first-text-color"></div>
-				</div>
-				<div class="image-viewer-exif-card-items flex flex-col gap-1"></div>
-			</div>
-		</template>
-	</div>
-	<button class="image-viewer-exif-toggle flex items-center gap-2 hidden absolute left-1/2 bottom-6 -translate-x-1/2 rounded-full border border-border-color bg-background-color-transparent-80 px-4 py-2 text-first-text-color backdrop-blur-md transition hover:bg-background-color-transparent-40" type="button" aria-label="EXIF" aria-expanded="false">
-		<i class="fa-solid fa-circle-info text-xs"></i>
-		<span class="text-xs font-semibold uppercase tracking-wider">EXIF</span>
-	</button>
-	<button class="image-viewer-next" type="button" aria-label="Next">
-		<i class="fa-solid fa-chevron-right"></i>
-	</button>
-</div>
-
-
-	
+  <section class="year"><h2>2026</h2>
+    <div class="row" id="note-0" data-find="层次矩阵 Hierarchical Matrices 比较 H、H²、SSS 与 HSS 矩阵的低秩表示，分析基的复用与消元过程中秩的变化。 A comparison of H, H², SSS and HSS representations, with emphasis on basis reuse and rank growth during elimination. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-11-04">11-04</time><a href="/2026/11/04/HierarchicalMat/">层次矩阵</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="蝶形算法 The Butterfly Algorithm 从互补低秩结构推导蝶形递推，比较基于相位插值、矩阵分解与骨架选取的构造方法。 Complementary low rank leads to a butterfly recursion that can be constructed by phase interpolation, matrix factorization or skeleton selection. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-11-04">11-04</time><a href="/2026/11/04/Butterfly/">蝶形算法</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="球谐变换 Spherical Harmonic Transforms 区分经度和纬度方向的计算，比较快速球谐变换的预计算成本、单次变换复杂度与误差传播。 Fast spherical harmonic transforms differ in how they organize the latitude calculation, amortize setup costs and control error propagation. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
+      <time datetime="2026-10-17">10-17</time><a href="/2026/10/17/SphericalHarmonic/">球谐变换</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="圆盘与球面上的数值计算 Computing on the Disk and the Sphere 比较双重覆盖下的保结构低秩逼近与 Jacobi 谱方法，分析原点和极点处的正则性约束。 Structure-preserving low-rank approximation on a double cover and Jacobi spectral methods treat regularity at the origin and poles in different ways. Scientific Computing 科学计算 Spectral Methods 谱方法">
+      <time datetime="2026-10-17">10-17</time><a href="/2026/10/17/DiskAndSphere/">圆盘与球面上的数值计算</a>
+    </div>
+  
+    <div class="row" id="note-4" data-find="平面曲线围成区域上的谱方法 Spectral Methods on Domains Bounded by Plane Curves 利用广义 Koornwinder 基构造稀疏微分矩阵，分析区域边界的代数结构对带宽的影响。 Generalized Koornwinder polynomials yield sparse differentiation matrices whose bandwidth depends on the algebraic structure of the boundary. Scientific Computing 科学计算 Spectral Methods 谱方法">
+      <time datetime="2026-10-17">10-17</time><a href="/2026/10/17/DomainBoundedByCurves/">平面曲线围成区域上的谱方法</a>
+    </div>
+  
+    <div class="row" id="note-5" data-find="Volterra 积分方程 Volterra Integral Equations 比较第二类 Volterra 方程的谱配点法与三角形谱方法，推导核的逼近次数与离散带宽的关系。 A comparison of collocation and a triangular spectral method for second-kind equations relates kernel approximation degree to matrix bandwidth. Scientific Computing 科学计算 Spectral Methods 谱方法">
+      <time datetime="2026-07-25">07-25</time><a href="/2026/07/25/VolterraIntegralEqn/">Volterra 积分方程</a>
+    </div>
+  
+    <div class="row" id="note-6" data-find="正方形上的函数逼近 Function Approximation on Squares 从连续 Gauss 消元推导自适应低秩逼近，区分分离秩与各坐标方向的多项式次数。 Continuous Gaussian elimination gives an adaptive approximation in which separation rank and polynomial resolution play distinct roles. Scientific Computing 科学计算">
+      <time datetime="2026-03-29">03-29</time><a href="/2026/03/29/ApproxOnSquare/">正方形上的函数逼近</a>
+    </div>
+  
+    <div class="row" id="note-7" data-find="Laplace 变换及其反演 The Laplace Transform and Its Inversion 从收敛半平面出发，分析正实轴上的 Laguerre 快速求和与复直线上的数值反演。 The half-plane of convergence sets the context for fast Laguerre summation on the positive real axis and inversion along a complex line. Analysis 分析 Scientific Computing 科学计算">
+      <time datetime="2026-02-05">02-05</time><a href="/2026/02/05/LaplaceTransform/">Laplace 变换及其反演</a>
+    </div>
+  
+    <div class="row" id="note-8" data-find="Clenshaw–Curtis 与 Gauss 求积 Clenshaw–Curtis and Gauss Quadrature 由 Chebyshev 多项式的矩和 Jacobi 矩阵的特征向量分别构造两类求积权重。 Chebyshev moments and eigenvectors of a Jacobi matrix provide two constructions of quadrature weights. Scientific Computing 科学计算">
+      <time datetime="2026-01-29">01-29</time><a href="/2026/01/29/Quadrature/">Clenshaw–Curtis 与 Gauss 求积</a>
+    </div>
+  
+    <div class="row" id="note-9" data-find="Clenshaw 算法 Clenshaw’s Algorithm 将三项递推写成三角方程组，由转置系统的回代推导正交多项式级数的求值算法。 Back substitution in a transposed triangular system yields the Clenshaw recurrence for orthogonal polynomial series. Scientific Computing 科学计算">
+      <time datetime="2026-01-28">01-28</time><a href="/2026/01/28/Clenshaw/">Clenshaw 算法</a>
+    </div>
+  </section>
+  <section class="year"><h2>2025</h2>
+    <div class="row" id="note-10" data-find="QR 分解与 QR 算法 QR Factorization and the QR Algorithm 比较四种正交化方法，推导带位移的 QR 迭代与 Hessenberg 矩阵的隐式更新。 Four orthogonalization procedures lead to a study of shifted QR iteration and implicit updates of Hessenberg matrices. Scientific Computing 科学计算">
+      <time datetime="2025-03-28">03-28</time><a href="/zh/2025/03/28/QR/">QR 分解与 QR 算法</a>
+    </div>
+  
+    <div class="row" id="note-11" data-find="分数阶导数与积分 Fractional Derivatives and Integrals 比较 Riemann–Liouville 与 Caputo 导数，推导复合公式和分部积分中的端点项。 Endpoint terms distinguish Riemann–Liouville and Caputo derivatives in composition and integration by parts. Analysis 分析 Numerical Analysis 数值分析">
+      <time datetime="2025-03-24">03-24</time><a href="/zh/2025/03/24/FracDerInt/">分数阶导数与积分</a>
+    </div>
+  
+    <div class="row" id="note-12" data-find="Julia 语言 The Julia Language 以 Richardson 迭代为例，说明 Julia 项目环境的复现、类型参数的选取与停止准则的检验。 A Richardson iteration illustrates reproducible Julia environments, type parameters and verification of a stopping criterion. Programming 编程">
+      <time datetime="2025-01-20">01-20</time><a href="/2025/01/20/Julia/">Julia 语言</a>
+    </div>
+  
+    <div class="row" id="note-13" data-find="Tau 方法 The Tau Method 将 Tau 离散解释为扰动方程，分析低阶残量约束与边界条件的分工。 The perturbed-equation interpretation of the tau method separates low-order residual constraints from boundary conditions. Scientific Computing 科学计算 Spectral Method 谱方法">
+      <time datetime="2025-01-15">01-15</time><a href="/zh/2025/01/15/TauMethod/">Tau 方法</a>
+    </div>
+  
+    <div class="row" id="note-14" data-find="正交多项式 Orthogonal Polynomials 讨论经典正交多项式的归一化与递推关系，并由 Jacobi 多项式导出相关变换。 Normalization and recurrence relations for classical families lead to transforms involving Jacobi polynomials. Chebyshev Polynomials Chebyshev 多项式 Orthogonal Polynomials 正交多项式">
+      <time datetime="2025-01-13">01-13</time><a href="/zh/2025/01/13/OrthogonalPoly/">正交多项式</a>
+    </div>
+  </section>
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-15" data-find="半单代数与有限群表示 Semisimple Algebras and Finite Group Representations 由模的直和分解研究半单代数，说明有限群表示的完全可约性与不可约分量的重数。 Direct sums of modules link semisimple algebras to complete reducibility and multiplicities of irreducible representations. Algebra 代数">
+      <time datetime="2024-12-18">12-18</time><a href="/2024/12/18/Representation/">半单代数与有限群表示</a>
+    </div>
+  
+    <div class="row" id="note-16" data-find="广义函数初步 Introduction to Distribution Theory 从检验函数与分布导数出发，讨论卷积、基本解、Fourier 变换及 Sobolev 空间。 Test functions and distributional derivatives provide a framework for convolution, fundamental solutions, Fourier transforms and Sobolev spaces. Analysis 分析">
+      <time datetime="2024-12-06">12-06</time><a href="/2024/12/06/Distribution/">广义函数初步</a>
+    </div>
+  
+    <div class="row" id="note-17" data-find="仿射代数几何与 Gröbner 基 Affine Algebraic Geometry and Gröbner Bases 从仿射代数集与多项式理想的对应关系出发，讨论单项式序与 Gröbner 基。 The correspondence between affine algebraic sets and polynomial ideals motivates monomial orders and Gröbner bases. Algebra 代数">
+      <time datetime="2024-12-01">12-01</time><a href="/2024/12/01/AffineAG&amp;Grobner/">仿射代数几何与 Gröbner 基</a>
+    </div>
+  
+    <div class="row" id="note-18" data-find="调和分析基础 Basic Harmonic Analysis 联系圆周上的 Fourier 级数与欧氏空间中的频率分解，分析正则性与振荡积分估计。 Fourier series on the circle and frequency decompositions in Euclidean space connect regularity with estimates for oscillatory integrals. Analysis 分析">
+      <time datetime="2024-11-13">11-13</time><a href="/2024/11/13/HarmonicAnalysis/">调和分析基础</a>
+    </div>
+  
+    <div class="row" id="note-19" data-find="交换代数初步 Introduction to Commutative Algebra 从诺特性与阿廷性出发，讨论局部化、整扩张和准素分解。 Noetherian and Artinian conditions provide the setting for localization, integral extensions and primary decomposition. Algebra 代数">
+      <time datetime="2024-11-04">11-04</time><a href="/2024/11/04/CommutativeAlgebra/">交换代数初步</a>
+    </div>
+  
+    <div class="row" id="note-20" data-find="Radon 测度 Radon Measures 用正则测度表示正线性泛函，讨论连续函数逼近与测度的收敛。 Representation of positive linear functionals by regular measures leads to approximation by continuous functions and convergence of measures. Analysis 分析">
+      <time datetime="2024-11-04">11-04</time><a href="/2024/11/04/RadonMeasure/">Radon 测度</a>
+    </div>
+  
+    <div class="row" id="note-21" data-find="主理想整环上有限生成模的结构定理 Finitely Generated Modules Over a PID 分离扭子模与自由部分，推导不变因子分解及其在线性代数标准型中的应用。 Separating torsion and free components leads to invariant factors and canonical forms in linear algebra. Algebra 代数">
+      <time datetime="2024-10-23">10-23</time><a href="/2024/10/23/FGModuleOnPID/">主理想整环上有限生成模的结构定理</a>
+    </div>
+  
+    <div class="row" id="note-22" data-find="Lᵖ 空间 Lᵖ Spaces 讨论对偶与自反性、弱型估计、算子插值和紧性，并区分端点空间的性质。 Duality, reflexivity, weak-type bounds, interpolation and compactness, including the endpoint cases. Analysis 分析">
+      <time datetime="2024-10-18">10-18</time><a href="/2024/10/18/LpSpace/">Lᵖ 空间</a>
+    </div>
+  
+    <div class="row" id="note-23" data-find="积分与微分 Integration and Differentiation 从 Lebesgue 积分的构造出发，比较收敛方式，再讨论累次积分与测度微分。 The construction of the Lebesgue integral leads to modes of convergence, iterated integration and differentiation of measures. Analysis 分析">
+      <time datetime="2024-10-10">10-10</time><a href="/2024/10/10/IntDiff/">积分与微分</a>
+    </div>
+  
+    <div class="row" id="note-24" data-find="有限元课程实验 Finite Element Projects 通过四组一维 Poisson 方程实验，检验单元装配、收敛阶与边界条件的处理。 Four experiments with the one-dimensional Poisson equation test element assembly, convergence orders and boundary conditions. Scientific Computing 科学计算 FEM 有限元">
+      <time datetime="2024-10-07">10-07</time><a href="/2024/10/07/FEMprojs/">有限元课程实验</a>
+    </div>
+  
+    <div class="row" id="note-25" data-find="Galois 理论简介 Introduction to Galois Theory 由域扩张次数与嵌入计数引入分裂域及 Galois 对应。 Extension degrees and counts of field embeddings lead to splitting fields and the Galois correspondence. Algebra 代数">
+      <time datetime="2024-09-22">09-22</time><a href="/2024/09/22/Galois/">Galois 理论简介</a>
+    </div>
+  
+    <div class="row" id="note-26" data-find="测度论 Measure Theory 由外测度构造测度，讨论测度延拓、全变差、Lebesgue 分解和 Radon–Nikodym 导数。 Outer measure provides a construction of measures. Further topics include extension, total variation, Lebesgue decomposition and Radon–Nikodym derivatives. Analysis 分析">
+      <time datetime="2024-09-22">09-22</time><a href="/2024/09/22/MeasureTheory/">测度论</a>
+    </div>
+  
+    <div class="row" id="note-27" data-find="模论初步 Introduction to Module Theory 用泛性质刻画模的直积、直和与张量积，再讨论投射模、内射模和基变换。 Universal properties characterize products, direct sums and tensor products of modules and lead to projectivity, injectivity and base change. Algebra 代数">
+      <time datetime="2024-09-22">09-22</time><a href="/2024/09/22/ModuleTheory/">模论初步</a>
+    </div>
+  
+    <div class="row" id="note-28" data-find="高等实分析 Advanced Real Analysis 中国科学技术大学 2024 年秋季高等实分析课程索引，涵盖测度、积分、函数空间与调和分析。 An index of USTC’s fall 2024 advanced real analysis notes on measures, integration, function spaces and harmonic analysis. Analysis 分析">
+      <time datetime="2024-09-16">09-16</time><a href="/2024/09/16/AdvRealAnalysis/">高等实分析</a>
+    </div>
+  
+    <div class="row" id="note-29" data-find="代数学 Algebra 中国科学技术大学 2024 年秋季代数学课程索引，涵盖模论、交换代数与有限群表示。 An index of USTC’s fall 2024 algebra notes on modules, commutative algebra and finite group representations. Algebra 代数">
+      <time datetime="2024-09-16">09-16</time><a href="/2024/09/16/Algebra/">代数学</a>
+    </div>
+  
+    <div class="row" id="note-30" data-find="数值计算基础 Foundations of Numerical Computing 按数值线性代数、逼近与离散化的关系编排中文讲义，涵盖有限差分法与有限元方法。 A guide to Chinese lecture notes on numerical linear algebra, approximation and discretization by finite differences and finite elements. Scientific Computing 科学计算">
+      <time datetime="2024-07-25">07-25</time><a href="/2024/07/25/NumericalCompute/">数值计算基础</a>
+    </div>
+  
+    <div class="row" id="note-31" data-find="Dirichlet 问题的 Green 函数 Green’s Functions for the Dirichlet Problem 由 Green 恒等式与基本解推导 Dirichlet 问题的积分表示，给出球与半空间的显式核。 Green’s identities and the fundamental solution yield a representation of the Dirichlet problem and explicit kernels for a ball and a half-space. PDE 偏微分方程">
+      <time datetime="2024-05-17">05-17</time><a href="/zh/2024/05/17/Green function/">Dirichlet 问题的 Green 函数</a>
+    </div>
+  
+    <div class="row" id="note-32" data-find="Fourier 变换与 Fourier 级数 Fourier Transforms and Fourier Series 从周期函数、实轴函数、有限网格与无限格点四种情形比较 Fourier 变换的归一化与反演。 Fourier normalization and inversion are compared for periodic functions, functions on the real line, finite grids and infinite lattices. Analysis 分析">
+      <time datetime="2024-05-09">05-09</time><a href="/zh/2024/05/09/Fourier/">Fourier 变换与 Fourier 级数</a>
+    </div>
+  
+    <div class="row" id="note-33" data-find="快速 Fourier 变换 The Fast Fourier Transform 从循环群上的特征标正交性出发，按奇偶下标分解离散 Fourier 变换，推导基二蝶形运算。 Orthogonality of characters on the cyclic group fixes the normalization. Splitting even and odd indices then yields the radix-two butterfly. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2024-04-28">04-28</time><a href="/2024/04/28/FFT/">快速 Fourier 变换</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
 
 </main>
-
-
-<script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/Swup.min.js" ></script><script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/SwupSlideTheme.min.js" ></script><script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/SwupScriptsPlugin.min.js" ></script><script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/SwupProgressPlugin.min.js" ></script><script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/SwupScrollPlugin.min.js" ></script><script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/SwupPreloadPlugin.min.js" ></script>
-<script>
-    window.swup = new Swup({
-        plugins: [
-            new SwupScriptsPlugin({
-                optin: true,
-            }),
-            new SwupProgressPlugin(),
-            new SwupScrollPlugin({
-                offset: 80,
-            }),
-            new SwupSlideTheme({
-                mainElement: ".main-content-body",
-            }),
-            new SwupPreloadPlugin(),
-        ],
-        containers: ["#swup"],
-    });
-
-    window.dispatchEvent(
-        new CustomEvent("redefine:swup:ready", {
-            detail: {
-                swup: window.swup,
-            },
-        }),
-    );
-</script>
-
-
-
-	<script type="module" src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/main.js" ></script>
-
-
-    <script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/odometer.min.js" ></script>
-    <link rel="stylesheet" href="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/assets/odometer-theme-minimal.css">
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script  src="https://registry.npmmirror.com/hexo-theme-redefine/2.9.0/files/source/js/libs/moment-with-locales.min.js" data-swup-reload-script></script>
-
-
-	
-</body>
-
-</html>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2024-05 · αₙ</title>
+<meta name="description" content="数值分析、快速算法与科学计算">
+<link rel="canonical" href="https://chenx.space/zh/archives/2024/05/">
+
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/archives/2024/05/">
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/archives/2024/05/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/zh/" aria-label="αₙ · 首页">α<sub>n</sub></a>
+  <nav aria-label="主导航">
+    
+      <a href="/zh/" >文章</a>
+    
+      <a href="/zh/tags/" >主题</a>
+    
+      <a href="/zh/archives/" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="/en/archives/2024/05/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <h1>2024-05</h1>
+  <label class="search">检索文章<input type="search" placeholder="输入标题、摘要或主题"></label>
+  <p hidden id="no-results">未找到匹配的文章。</p>
+  
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-0" data-find="有限差分法误差分析 Error Analysis of Finite Difference Methods 分别利用离散逆算子与时间推进算子，分析边值问题和初值问题中的误差传播。 Discrete inverses and time-stepping operators describe error propagation in boundary and initial value problems. Numerical Analysis 数值分析 FDM 有限差分">
+      <time datetime="2024-05-29">05-29</time><a href="/zh/2024/05/29/Error_FDM/">有限差分法误差分析</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="Fourier 谱方法 Fourier Spectral Methods 从带限插值推导微分矩阵，分析偶数网格上 Nyquist 模态对一阶与二阶导数的不同贡献。 Band-limited interpolation yields differentiation matrices and explains the distinct roles of the Nyquist mode in first and second derivatives. Spectral Method 谱方法">
+      <time datetime="2024-05-20">05-20</time><a href="/zh/2024/05/20/Fourier_Spectral/">Fourier 谱方法</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="Dirichlet 问题的 Green 函数 Green’s Functions for the Dirichlet Problem 由 Green 恒等式与基本解推导 Dirichlet 问题的积分表示，给出球与半空间的显式核。 Green’s identities and the fundamental solution yield a representation of the Dirichlet problem and explicit kernels for a ball and a half-space. PDE 偏微分方程">
+      <time datetime="2024-05-17">05-17</time><a href="/zh/2024/05/17/Green function/">Dirichlet 问题的 Green 函数</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="Fourier 变换与 Fourier 级数 Fourier Transforms and Fourier Series 从周期函数、实轴函数、有限网格与无限格点四种情形比较 Fourier 变换的归一化与反演。 Fourier normalization and inversion are compared for periodic functions, functions on the real line, finite grids and infinite lattices. Analysis 分析">
+      <time datetime="2024-05-09">05-09</time><a href="/zh/2024/05/09/Fourier/">Fourier 变换与 Fourier 级数</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

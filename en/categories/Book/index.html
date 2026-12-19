@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book · αₙ</title>
+<meta name="description" content="Numerical analysis, fast algorithms and scientific computing">
+<link rel="canonical" href="https://chenx.space/en/categories/Book/">
+
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/categories/Book/">
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/categories/Book/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/en/" aria-label="αₙ · Home">α<sub>n</sub></a>
+  <nav aria-label="Navigation">
+    
+      <a href="/en/" >Posts</a>
+    
+      <a href="/en/tags/" >Topics</a>
+    
+      <a href="/en/archives/" >Archive</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">About</a>
+    <a class="switch" href="/zh/categories/Book/" lang="zh-CN" hreflang="zh-CN" aria-label="切换至中文">中文</a>
+  </nav>
+</header>
+<main>
+
+  <h1>Book</h1>
+  <label class="search">Find posts<input type="search" placeholder="Search titles, abstracts or topics"></label>
+  <p hidden id="no-results">No matching posts.</p>
+  
+  <section class="year"><h2>2025</h2>
+    <div class="row" id="note-0" data-find="加权残量法 Weighted Residual Methods 通过检验函数的选取，比较谱配点法、Galerkin 法、矩方法与最小二乘法。 The choice of test functions distinguishes collocation, Galerkin, moment and least-squares methods. Spectral Method Spectral Method">
+      <time datetime="2025-11-21">11-21</time><a href="/2025/11/21/WeightResidual/">Weighted Residual Methods</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="快速 Chebyshev 变换 Fast Chebyshev Transforms 利用偶延拓和离散余弦变换，在 Lobatto 节点值与 Chebyshev 系数之间双向转换。 Even extension and the discrete cosine transform convert between Lobatto samples and Chebyshev coefficients. Scientific Computing Scientific Computing Spectral Method Spectral Method">
+      <time datetime="2025-03-26">03-26</time><a href="/2025/03/26/FastChebTransform/">Fast Chebyshev Transforms</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="Gauss 型求积公式 Gauss-Type Quadrature 比较自由节点与指定端点时的代数精度，推导 Gauss、Radau 和 Lobatto 求积公式。 Prescribing endpoints changes the degree of exactness of Gauss, Radau and Lobatto quadrature rules. Scientific Computing Scientific Computing Spectral Method Spectral Method">
+      <time datetime="2025-03-26">03-26</time><a href="/2025/03/26/GaussQuad/">Gauss-Type Quadrature</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="稀疏线性方程组的迭代法 Iterative Methods for Sparse Linear Systems 从试探空间和检验空间的选取推导 Krylov 迭代，比较能量误差与残差的极小化。 The choice of trial and test spaces determines whether a Krylov method minimizes energy error or residual norm. Numerical Analysis Numerical Analysis">
+      <time datetime="2025-01-26">01-26</time><a href="/2025/01/26/IterativeMethod/">Iterative Methods for Sparse Linear Systems</a>
+    </div>
+  </section>
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-4" data-find="区域分解法 Domain Decomposition Methods 比较重叠 Schwarz 方法与 Robin 传输条件，分析界面参数对误差衰减的影响。 Overlapping Schwarz iterations and Robin transmission conditions illustrate the dependence of error decay on interface parameters. Scientific Computing Scientific Computing Domain Decomposition Domain Decomposition">
+      <time datetime="2024-12-20">12-20</time><a href="/2024/12/20/DomainDecomposition/">Domain Decomposition Methods</a>
+    </div>
+  
+    <div class="row" id="note-5" data-find="Chebyshev 多项式基础 Chebyshev Polynomials 比较四类 Chebyshev 多项式的零点与正交性，区分一致逼近和加权最小二乘逼近。 The zeros and orthogonality of the four Chebyshev families help distinguish uniform approximation from weighted least squares. Scientific Computing Scientific Computing Chebyshev Polynomials Chebyshev Polynomials">
+      <time datetime="2024-10-07">10-07</time><a href="/en/2024/10/07/ChebBasic/">Chebyshev Polynomials</a>
+    </div>
+  
+    <div class="row" id="note-6" data-find="有限差分法误差分析 Error Analysis of Finite Difference Methods 分别利用离散逆算子与时间推进算子，分析边值问题和初值问题中的误差传播。 Discrete inverses and time-stepping operators describe error propagation in boundary and initial value problems. Numerical Analysis Numerical Analysis FDM FDM">
+      <time datetime="2024-05-29">05-29</time><a href="/2024/05/29/Error_FDM/">Error Analysis of Finite Difference Methods</a>
+    </div>
+  
+    <div class="row" id="note-7" data-find="Fourier 谱方法 Fourier Spectral Methods 从带限插值推导微分矩阵，分析偶数网格上 Nyquist 模态对一阶与二阶导数的不同贡献。 Band-limited interpolation yields differentiation matrices and explains the distinct roles of the Nyquist mode in first and second derivatives. Spectral Method Spectral Method">
+      <time datetime="2024-05-20">05-20</time><a href="/2024/05/20/Fourier_Spectral/">Fourier Spectral Methods</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">Back to top ↑</a></footer>
+</body></html>

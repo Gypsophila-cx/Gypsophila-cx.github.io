@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2024-12 · αₙ</title>
+<meta name="description" content="数值分析、快速算法与科学计算">
+<link rel="canonical" href="https://chenx.space/zh/archives/2024/12/">
+
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/zh/archives/2024/12/">
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/archives/2024/12/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/zh/" aria-label="αₙ · 首页">α<sub>n</sub></a>
+  <nav aria-label="主导航">
+    
+      <a href="/zh/" >文章</a>
+    
+      <a href="/zh/tags/" >主题</a>
+    
+      <a href="/zh/archives/" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="/en/archives/2024/12/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <h1>2024-12</h1>
+  <label class="search">检索文章<input type="search" placeholder="输入标题、摘要或主题"></label>
+  <p hidden id="no-results">未找到匹配的文章。</p>
+  
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-0" data-find="超球谱方法 The Ultraspherical Spectral Method 将微分、乘法与换基算子组合成几乎带状的方程组，分析边界条件与求解成本。 Differentiation, multiplication and basis conversion give an almost banded system with additional rows for boundary conditions. Scientific Computing 科学计算 Spectral Method 谱方法">
+      <time datetime="2024-12-21">12-21</time><a href="/zh/2024/12/21/UltrasphericalSpectral/">超球谱方法</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="区域分解法 Domain Decomposition Methods 比较重叠 Schwarz 方法与 Robin 传输条件，分析界面参数对误差衰减的影响。 Overlapping Schwarz iterations and Robin transmission conditions illustrate the dependence of error decay on interface parameters. Scientific Computing 科学计算 Domain Decomposition 区域分解">
+      <time datetime="2024-12-20">12-20</time><a href="/zh/2024/12/20/DomainDecomposition/">区域分解法</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="半单代数与有限群表示 Semisimple Algebras and Finite Group Representations 由模的直和分解研究半单代数，说明有限群表示的完全可约性与不可约分量的重数。 Direct sums of modules link semisimple algebras to complete reducibility and multiplicities of irreducible representations. Algebra 代数">
+      <time datetime="2024-12-18">12-18</time><a href="/2024/12/18/Representation/">半单代数与有限群表示</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="广义函数初步 Introduction to Distribution Theory 从检验函数与分布导数出发，讨论卷积、基本解、Fourier 变换及 Sobolev 空间。 Test functions and distributional derivatives provide a framework for convolution, fundamental solutions, Fourier transforms and Sobolev spaces. Analysis 分析">
+      <time datetime="2024-12-06">12-06</time><a href="/2024/12/06/Distribution/">广义函数初步</a>
+    </div>
+  
+    <div class="row" id="note-4" data-find="仿射代数几何与 Gröbner 基 Affine Algebraic Geometry and Gröbner Bases 从仿射代数集与多项式理想的对应关系出发，讨论单项式序与 Gröbner 基。 The correspondence between affine algebraic sets and polynomial ideals motivates monomial orders and Gröbner bases. Algebra 代数">
+      <time datetime="2024-12-01">12-01</time><a href="/2024/12/01/AffineAG&amp;Grobner/">仿射代数几何与 Gröbner 基</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>
