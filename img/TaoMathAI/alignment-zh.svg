@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="192" viewBox="0 0 620 192" role="img" aria-labelledby="title" xml:lang="zh-CN">
+<title id="title">从数学知识出发，两个目标大致同向。</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#226781" d="M0 0L8 4 0 8 2 4Z"/></marker></defs>
+<g text-anchor="middle" font-family="Source Han Serif SC, Songti SC, SimSun, Noto Serif CJK SC, serif">
+<text x="100" y="96" fill="#1d3043" font-size="23"><tspan x="100" dy="0.34em">数学知识</tspan></text>
+<path d="M192 96L460 50" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="524" y="50" fill="#226781" font-size="23"><tspan x="524" dy="0.34em">目标一</tspan></text>
+<path d="M192 96L460 142" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="524" y="142" fill="#226781" font-size="23"><tspan x="524" dy="0.34em">目标二</tspan></text>
+</g></svg>

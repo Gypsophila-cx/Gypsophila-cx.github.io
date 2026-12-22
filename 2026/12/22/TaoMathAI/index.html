@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人工智能时代的数学 · αₙ</title>
+<meta name="description" content="假如有一天，我们有了许许多多正确的证明，多得谁也读不过来，数学究竟进步了多少？陶哲轩从解题谈起，考察数学家在日常工作中所看重、却很少明说的几件事。">
+<link rel="canonical" href="https://chenx.space/2026/12/22/TaoMathAI/">
+
+<link rel="alternate" hreflang="zh-CN" href="https://chenx.space/2026/12/22/TaoMathAI/">
+<link rel="alternate" hreflang="en" href="https://chenx.space/en/2026/12/22/TaoMathAI/">
+
+<link rel="alternate" type="application/atom+xml" title="α" href="/atom.xml">
+<link rel="icon" type="image/svg+xml" href="/alpha.svg">
+<link rel="stylesheet" href="/academic.css?v=table-3">
+<link rel="stylesheet" href="/css/reveal-embed.css">
+<meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="/zh/" aria-label="αₙ · 首页">α<sub>n</sub></a>
+  <nav aria-label="主导航">
+    
+      <a href="/zh/" >文章</a>
+    
+      <a href="/zh/tags/" >主题</a>
+    
+      <a href="/zh/archives/" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="/en/2026/12/22/TaoMathAI/" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <article>
+    <h1>人工智能时代的数学</h1>
+    <div class="meta"><time datetime="2026-12-22">2026年12月22日</time>
+       · <a href="/zh/tags/Else/">随笔</a>
+    </div>
+    
+    
+    
+    <details class="contents">
+      <summary aria-controls="outline"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h9M1 14h2m2 0h11"/></svg>目录</summary>
+      <nav id="outline" aria-label="文章目录">
+        <div class="outline-title">目录<button type="button" aria-label="收起目录">×</button></div>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-%E4%BB%8E%E4%B8%80%E6%AE%B5%E5%BE%80%E4%BA%8B%E8%B0%88%E8%B5%B7"><span class="toc-text">1　从一段往事谈起</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E9%97%AE%E9%A2%98%E7%9A%84%E7%94%B1%E6%9D%A5"><span class="toc-text">2　问题的由来</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-%E7%AC%AC%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%83%BD%E5%81%9A%E4%BA%9B%E4%BB%80%E4%B9%88"><span class="toc-text">3　第一个问题　人工智能能做些什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E8%83%BD%E5%8A%9B%E7%8C%9C%E6%83%B3%E7%9A%84%E6%AD%A3%E4%BA%A4%E8%A1%A5"><span class="toc-text">4　能力猜想的正交补</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-%E5%8F%A6%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98-%E6%88%91%E4%BB%AC%E5%81%9A%E6%95%B0%E5%AD%A6%E6%89%80%E6%B1%82%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88"><span class="toc-text">5　另一个问题　我们做数学所求的是什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#6-%E4%BB%A5%E8%A7%A3%E9%A2%98%E4%B8%BA%E4%BE%8B"><span class="toc-text">6　以解题为例</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#7-%E4%BB%8E%E8%AF%81%E6%98%8E%E7%9A%84%E7%A8%80%E7%BC%BA%E5%88%B0%E8%AF%81%E6%98%8E%E7%9A%84%E4%B8%B0%E8%A3%95"><span class="toc-text">7　从证明的稀缺到证明的丰裕</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#8-%E4%BB%8E%E7%9B%AE%E6%A0%87%E8%B0%88%E5%88%B0%E5%87%A0%E6%9D%A1%E5%BB%BA%E8%AE%AE"><span class="toc-text">8　从目标谈到几条建议</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-%E6%9C%AB%E4%BA%86%E7%9A%84%E5%87%A0%E5%8F%A5%E8%AF%9D"><span class="toc-text">9　末了的几句话</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#10-%E8%87%B4%E8%B0%A2"><span class="toc-text">10　致谢</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%E5%BD%95-A-%E4%B8%80%E4%BA%9B%E6%96%B0%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%96%B9%E6%B3%95%E5%92%8C%E8%AE%BE%E6%96%BD"><span class="toc-text">附录 A　一些新的工作方法和设施</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8E%9F%E6%B3%A8"><span class="toc-text">原注</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE"><span class="toc-text">参考文献</span></a></li></ol>
+      </nav>
+    </details>
+    
+    <div class="prose" lang="zh-CN"><p><strong>陶哲轩</strong>（Terence Tao）</p>
+<blockquote>
+<p><strong>译者按</strong>　本文译自陶哲轩的 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.16753v1"><em>Mathematics in the Age of AI</em></a>，以 2026 年 8 月的第一版为底本。文中的「我」指原作者，「目前」等说法也以成文时为准。中译及图表重绘借助了人工智能工具，文末第十节所述则是作者撰写原文时使用这些工具的情形。</p>
+</blockquote>
+<p><strong>摘要</strong>　这篇文章是根据我在 2026 年国际数学家大会上所作的一次公众演讲写成的。人工智能工具一旦能担负起数学研究中的一些工作，数学界该怎样应对？姑且搁下有关这些工具究竟有多大本领的争论，假定它们迟早会有这样的本领。这样一来，我们便可以单独考察另一个问题。我们做数学研究，究竟想做成些什么，又看重些什么？我将以解题为例来谈这个问题。</p>
+<h2 id="1-从一段往事谈起"><a href="#1-从一段往事谈起" class="headerlink" title="1　从一段往事谈起"></a>1　从一段往事谈起</h2><p>几百年来，数学建立在「朴素」的基础上，发展得相当顺利。数学家证明了许多关于集合、数和无穷的定理，却很少觉得有必要确切说出这些东西究竟是什么。说起来，连证明本身究竟是什么，也很少有人追问。这一类问题大抵留给哲学家去想，数学家尽可以安心做自己的数学。</p>
+<p>到了二十世纪初，情形起了变化。1901 年罗素发现的悖论 [<a href="#ref-14">14</a>] 和 1931 年哥德尔证明的不完备性定理 [<a href="#ref-8">8</a>] 等一系列发现，迫使数学家回过头来，仔细审查本行中向来默许的一些前提。朴素集合论的公理彼此矛盾。一个形式系统，倘若相容，又有足够强的表达能力，便无法在自身之内证明自己的相容性。</p>
+<p>这场数学基础危机大致从 1900 年延续到 1930 年。那几十年，数学界着实很不平静。不过，经过这番动荡，数学有了一套明确、严密而又通行的基础，收获可谓极大。数学所研究的对象，推理所依据的规则，都一一陈列出来，可以查考，可以传授，后来发现，连推理也可以交给机器去做了。这套基础当然还有不少可改进之处，关于数学基础的研究至今仍在继续。不过，现有的基础经受了一个世纪的严格考验，我们今天在这个基础上做数学，已经有了很大的把握。</p>
+<p>依我看，数学又将经历一番相仿的动荡。上一回受到考验的是我们凭什么断定一个数学命题为真。这一回受到考验的，却是数学界许多约定俗成的看法和做法。怎样才算有所贡献？什么样的工作值得奖励？一件事懂到什么地步才算懂了？一项工作又该算是谁做的，或者说，是由什么做的？我想，我们做数学，心里原有许多不成文的宗旨，如今恐怕非得把它们说清楚不可了。待到逐一推敲，写成明文，这场风波过后，数学界想必会比从前更有力量，也更经得起考验。</p>
+<h2 id="2-问题的由来"><a href="#2-问题的由来" class="headerlink" title="2　问题的由来"></a>2　问题的由来</h2><p>这篇文章围绕着一个问题。</p>
+<p><strong>问题 2.1（数学界如何应对）</strong>　现代人工智能技术问世了。对于这些技术，以及它们在数学上已有的本领，或是据称已有的本领，数学界<sup id="call-1"><a href="#note-1">注 1</a></sup>该怎样应对？</p>
+<p>这是整个数学界的问题。我不敢说自己知道全部答案，谁也不知道。不过，怎样着手回答这个问题，我倒有一点想法。</p>
+<p>首先，问题 2.1 本身并非一道数学题。它是一个关于数学的问题，也牵涉政治、伦理、社会和文化，单凭逻辑推理无从裁决。虽说如此，为了看清这个问题的条理，下面我还是要有意借用几种大家熟悉的精确说法，诸如猜想、假设之类。</p>
+<h2 id="3-第一个问题-人工智能能做些什么"><a href="#3-第一个问题-人工智能能做些什么" class="headerlink" title="3　第一个问题　人工智能能做些什么"></a>3　第一个问题　人工智能能做些什么</h2><p>问题 2.1 该怎样回答，很大程度上取决于人工智能工具究竟能做些什么。为了方便起见，我们不妨把这件事说得像个数学问题。这样得到的猜想有一大族，随许许多多自由参数而变。</p>
+<p><strong>猜想 3.1（人工智能能力猜想的一般形式）</strong>　在不远的将来，到了某个时候，某些人工智能工具，付出某种代价，辅以某种程度的人工监督，便能在数学的某些领域，担负起某些研究工作，成功率达到某个不可忽略的数值，所得结果在正确性和质量上也达到某种水准。</p>
+<p>上面每个「某」字都留了一个空，或者说，都引进了一个自由参数。这些空可以有许多填法，填法不同，猜想也就各异。其间细微的分别颇为重要，本文却用不着一一辨明。我们只须把猜想 3.1 粗略地分成强弱两类。</p>
+<p>倘若连很弱的猜想也不成立，我们大可放心地断定，这一代人工智能工具对数学研究不会有什么长远的影响，大家尽可以照旧做下去。反过来，倘若连最强的猜想也成立，要把现有的风气和做法原封不动地维持下去，可就很难了。尤其是我们若仍把尽量多解几道悬而未决的问题看作头等大事，情形就更是如此。</p>
+<p>可见，在猜想 3.1 尚且众说纷纭的时候，要把问题 2.1 讨论出个头绪来，很不容易。难怪谈到人工智能与数学，公开的争论大都集中在能力猜想究竟有哪些版本成立。我自己也为此作过不少演讲，写过不少文章，还在社交媒体上发过不少帖子。</p>
+<p>到今天，关于这些猜想，我们手头已有了大量的材料。可惜，其中大半没有经过严格控制条件的科学试验。公开的材料又大有偏颇，成功了就公之于众，失败了便不作声。科学以外的种种利害关系也在起作用。究竟试了多少回，人从旁作了多少铺垫，耗费了多少算力，题目和解法在多大程度上已见于模型接触过的文献，这些要紧的代价和变数往往都没有交代。有时，人们还把某个猜想是否成立，同自己是否盼望它成立混在了一起。</p>
+<p>能力猜想虽与问题 2.1 关系极大，我在这里却打算就此打住，只提一提 First Proof 计划 [<a href="#ref-7">7</a>] 最近的结果。这项独立的评估要看一看，最先进的人工智能模型及其配套系统，遇到真正新提出的数学问题，究竟能做到哪一步。每一批有十道研究水平的题目，由各个领域中正在做研究的数学家提供。出题人知道解法，却从未把解法放到网上。</p>
+<p>第二批试验 [<a href="#ref-6">6</a>] 严格控制了条件，参加的有四套人工智能系统。所用的模型都是截至 2026 年 5 月 28 日已向公众开放的。解答交给专家评阅，既看对错，也看写得好不好。十道题中有七道，各至少有一套系统交出了一份及格的答卷。所谓及格，是说解答几乎无可挑剔，至多只须略加修改。每道题的计算费用约为几十至几百美元。这个计划还要继续出题。</p>
+<h2 id="4-能力猜想的正交补"><a href="#4-能力猜想的正交补" class="headerlink" title="4　能力猜想的正交补"></a>4　能力猜想的正交补</h2><p>把能力猜想从问题 2.1 里分出来，还剩些什么？借用线性代数的说法，我在本文想讨论的，正是能力猜想在问题 2.1 中的「正交补」。为了把这一部分单独提出来，且容我作一个说得不大精确的假设。</p>
+<p><strong>假设 4.1（工作假设）</strong>　人工智能能力猜想有一个相当强的版本成立。用不了太久，人工智能工具便能担负起相当一部分数学研究工作。成功率和工作质量都相当不错，所需的人力监督和费用也都在可接受的范围之内。</p>
+<p>「相当」也好，「可接受」也好，究竟以什么为度，于下文没有多大关系。</p>
+<p>从这里起，请读者姑且承认假设 4.1 这个前提。这并不要求读者盼望它成真，或是相信它，或是把它当作事实接受下来。我们只考察在这个条件下会有些什么后果。因此，凡是用来支持或反驳这项工作假设的证据，同下面的讨论也都「正交」。</p>
+<h2 id="5-另一个问题-我们做数学所求的是什么"><a href="#5-另一个问题-我们做数学所求的是什么" class="headerlink" title="5　另一个问题　我们做数学所求的是什么"></a>5　另一个问题　我们做数学所求的是什么</h2><p>一旦作了这项工作假设，另一个根本问题便显露出来了。</p>
+<p><strong>问题 5.1（目标与价值）</strong>　我们做数学研究，究竟想达到什么目的？在数学界，我们所珍视的又是什么？向公众、学生或资助机构介绍自己的工作时，我们总会明白说出几项目标来。我尤其想问，平日做起研究来，我们实际上一心追求，口头上却很少提起的，又是些什么？</p>
+<p>从前，我们大抵把问题 5.1 留给了人文学者，留给研究数学的历史学家、哲学家和社会学家，自己只须专心对付本行的技术问题。工作假设若成立，我们恐怕就没有这份清福了。不过，回想当年的数学基础危机，我以为，纵使工作假设终于落空，认真追究一番这个问题，也会大有益处。</p>
+<p>那么，我们做数学有哪些目的？据我所知，还没有谁把它们系统地开列出来，成为一份公认的清单。我先随手列几项。</p>
+<ul>
+<li>解决尚未解决的问题，纯粹数学的和应用数学的都在内。</li>
+<li>创立新的理论，发现新的结构，发展新的方法。</li>
+<li>了解我们周围的世界。</li>
+<li>使数学家得以聚在一起，成为一个能长久维持下去的学术共同体。</li>
+<li>培养下一代数学家，让他们来引导这门学科今后的发展。</li>
+<li>为大家共有、日积月累而又彼此贯通的数学知识添一份贡献。</li>
+<li>创造有恒久美感的作品。</li>
+<li>……</li>
+</ul>
+<p>读者不妨接着往下添。</p>
+<p>从历史上看，这几件事彼此正相关。在一件事上有了进展，往往也就离另外几项目标近了一步。譬如，为了解一道难题，想出了一种新方法。围绕着这种方法，渐渐聚起一批研究者，有了跟他们学的学生，后来又有了教科书。等到成了一门理论，人们发现，原来在别处也用得上它。既有这层关系，平日只消拿其中一两项来衡量其余各项，也还方便。其余的，大家心照不宣便是了。关于这些目标何以能彼此相合，参看图 1 和我早先的一篇文章 [<a href="#ref-18">18</a>]。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/alignment-zh.svg" alt="从数学知识出发，两个目标大致同向。"></div><figcaption>图 1　以往，数学的几项目标，拿其中任何一项来衡量其余各项，大致都还管用。</figcaption></figure>
+
+<p>不过，拿一项指标来衡量成绩，若一心只求把这项指标提上去，无论指标选得多好，都难免有触犯古德哈特定律之虞。古德哈特最初谈的是货币政策 [<a href="#ref-9">9</a>]。后来经玛丽莲·斯特拉森 [<a href="#ref-16">16</a>] 转述，下面这句话便流传开来。</p>
+<blockquote>
+<p>一项指标一旦成了目标，便不再是好的衡量标准了。</p>
+</blockquote>
+<p>人工智能工具尤其容易使这条定律应验，理由有两个，彼此独立。一个在技术方面。我们看一项结果，往往凭外表的某些迹象，来判断它是否真有我们所要的性质。生成式人工智能力求做到的，恰好是使这项结果看上去令人满意。至于这些迹象背后究竟有没有相应的实质，它本身却无从保证。因此，衡量的尺度同所量的东西之间稍有距离，它便格外善于找出这个空隙来。</p>
+<p>另一个在经济方面。人工智能这一行，什么样的成绩能带来经济上的好处呢？要能当场演示，能用一句话报出来，还能放在一起比个高低。用来比的，恰好又是我们向来借以衡量其余各项目标的那几项指标。</p>
+<p>这样一来，倘若一味在一两项目标上求进展，数学上许多向来彼此相合的目标，便可能各行其是了。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/divergence-zh.svg" alt="解奥赛题、解埃尔德什的问题、解决研究问题、创作传世之作、培养下一代、建设学术共同体、应用知识、建立理论"></div><figcaption>图 2　一味在少数几项目标上求进展，原来彼此相合的目标便分道扬镳了。这张图当然简单得过了头。单说维数，就该高得多。</figcaption></figure>
+
+<h2 id="6-以解题为例"><a href="#6-以解题为例" class="headerlink" title="6　以解题为例"></a>6　以解题为例</h2><p>为了把上面的话说得具体些，我想从数学研究中单挑出一件事来谈，就是解题。不消说，做数学的远不止这一件事。譬如建立理论，同解题相辅相成，至少同解题一样重要，值得另作一番考察。教学、指导后学，以及维系学术共同体的种种服务工作，也都如此。不过，先拿解题作例子，倒很自然。工作假设若成立，首当其冲的恐怕就是解题。再说，论到嘴里明说的目标同心里默认的目标相去有多远，只怕也要数解题了。</p>
+<p>且让我们试着把对于解题的期望写下来。头一回，也许会这样写。</p>
+<p><strong>目标 6.1（第一次尝试）</strong>　悬而未决的问题，能解决多少就解决多少。</p>
+<p>照这个说法，眼前只有一个极简单的网络。我们所求的，无非是让尽量多的问题沿着这条箭头走到另一端。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/proof-1-zh.svg" alt="未决问题 → 待核实的解答"></div></figure>
+
+<p>远在人工智能问世以前，我们就知道，这样衡量成绩很不妥当。理由平常得很。照此一味求多，便会得到许许多多关于重大未决问题的错误解答。凡是公开了电子邮箱的数学家，对于那一封接一封寄来的、声称证明了黎曼猜想的信，想必都不陌生。看来目标得改一改。</p>
+<p><strong>目标 6.2（第二次尝试）</strong>　悬而未决的问题，尽量多解决一些，还得核实解答确实无误。</p>
+<p>这样，图上便多了一步。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/proof-2-zh.svg" alt="未决问题 → 待核实的解答 → 经核实的解答"></div></figure>
+
+<p>如今我们已经能把数学证明自动译成 Rocq、HOL、Lean 等证明助手所用的形式语言 [<a href="#ref-10">10</a>, <a href="#ref-12">12</a>]<sup id="call-2"><a href="#note-2">注 2</a></sup>。自动形式化和人工智能这两方面的进展，使得在许多场合，找证明和核对证明都比从前快了许多。照我们的工作假设，还会更快。说到底，一个证明一经形式化验证，我们相信它是对的，便无须再打听作者的声望如何，做事仔细不仔细了。</p>
+<p>可是，这里又有一种出岔子的可能。假定人工智能工具写出长长的一篇证明，核对下来，一点不错，偏偏没有一个人懂，连当初叫它做这件事的人也不懂。那又怎样呢？</p>
+<p>这样的顾虑已经有了事实根据。专门搜集数学问题的网站，譬如埃尔德什问题数据库 [<a href="#ref-5">5</a>]<sup id="call-3"><a href="#note-3">注 3</a></sup>，已经收到了几十份由人工智能写出的证明。其中有许多很可能是对的。不过，有相当一部分还没有一位行家自告奋勇来核对，肯为它的正确性作保。有几回，提交证明的人自己就声明，他没有资格作这样的判断。我们很可能不久便会遇到这样的情形。一项重大的数学成果，证明已经核实，却没有一个人懂到能把它讲给别人听的地步。</p>
+<p>看来目标还得再改一改。</p>
+<p><strong>目标 6.3（第三次尝试）</strong>　悬而未决的问题，尽量多解决一些，核实解答无误，还要能把所得的结果讲清楚，让数学界的同行听得懂。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/proof-3-zh.svg" alt="未决问题 → 待核实的解答 → 经核实的解答 → 写得清楚的解答"></div></figure>
+
+<p>论到把证明写给人看，现有的人工智能工具可谓好坏参半。拼写、文法和排版几乎无可挑剔<sup id="call-4"><a href="#note-4">注 4</a></sup>。可是，无关紧要的地方往往不惜笔墨，到了整个论证中最有意思、最有新意之处，却轻轻一笔带过，有时索性把它遮掩起来了。读这样的文章，还常常弄不清这项结果在前人的工作中居于什么地位。读者原想先看个大意，再决定值不值得花工夫细读，这一点方便也往往得不到。</p>
+<p>要检验一个证明对不对，标准还算分明。若要设法把它讲得更好，怎样才算「好」，就模糊得多了。照工作假设，人工智能在这方面也会比今天高明许多。不过有一点，我觉得大家还不大留意。<strong>讲解也有讲得过了头的时候。</strong> 一篇证明尽可以写得太过圆熟，以至于例行的几步同真正困难的几步，读起来一样轻而易举。</p>
+<p>人写的证明里，凡是作者当初颇费踌躇的地方，行文间往往还留着一点自然的滞涩。也许是一句略带歉意的话，也许是一个交代得格外仔细的引理，也许忽然换了记号，或者有一段文字，一望而知已经改过好几遍。这点滞涩大有用处。读到这里，读者会知道该放慢些，留心看了。一门学问里有许多只可意会的东西，主要就靠这样的途径传给后来的人。</p>
+<p>一篇证明，若用人工智能润色得过了头，错字、拗口的句子、杂乱的章法这一类人为的障碍固然磨平了，连那一点自然的滞涩也一并磨去了。剩下来的一篇文字，读起来很容易，要从中学到什么却很难。说来有趣，人讲解时犯的「错」，有时倒真能帮读者的忙。请看图 3。</p>
+<figure class="illustration"><div class="figure-images"><img src="https://arxiv.org/html/2608.16753v1/bourgain-besicovitch.jpg" alt="陶哲轩在布尔甘论文页边留下的手写批注"></div><figcaption>图 3　布尔甘 1991 年一篇论文 [<a href="#ref-3">3</a>] 中的一页。旁边的批注是我写的。那时候我比现在年轻得多，那篇文章也着实读得我恼火。可是，就这么一篇篇硬读下来，我渐渐懂得了布尔甘怎样想问题。后来，倒是我自己专找他的文章来读了。另见 [<a href="#ref-19">19</a>]、[<a href="#ref-17">17</a>]。</figcaption></figure>
+
+<p>说到这里，值得重温一下瑟斯顿那篇名文 [<a href="#ref-21">21</a>] 里的一段话。放在人工智能时代读来，它同 1994 年写下时一样切题。</p>
+<blockquote>
+<p>我们做数学，并没有一份抽象的生产定额，规定要出多少个定义、多少条定理、多少篇证明。衡量我们做得好不好，就看我们的工作能不能使人把数学理解得更透彻，思考起数学问题来头脑更清楚，更有成效。</p>
+</blockquote>
+<p>所以，一篇证明要对本行真有贡献，写得正确，写得可读，还欠着一层。同行得承认这项结果，看出它的价值，消化了它，拿到自己的工作中去用。要帮读者消化，作者大有可为。当初是怎样忽然想通了一个关节，走过哪些冤枉路，研究这个问题的日子里又有些什么故事，都可以讲给人听。至于今天的人工智能工具，自己是怎样把题解出来的，外人很难看个明白。专有模型的内部情形属于商业秘密，尤其如此。</p>
+<p>我们不妨把目标再改一回。</p>
+<p><strong>目标 6.4（第四次尝试）</strong>　解决悬而未决的问题，核实解答无误，把结果讲清楚，使数学界能够消化它，承认它。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/proof-4-zh.svg" alt="未决问题 → 待核实的解答 → 经核实的解答 → 写得清楚的解答 → 同行认可的解答"></div></figure>
+
+<p>一项结果要得到同行的承认，总得假以时日，也总得有人下工夫。作者用心写，讲得好，自然有所帮助。可到头来，这件事须经别人之手，单凭作者和他手中的工具，任怎样改进也办不成。现行的出版制度把这项工作托付给编辑和审稿人。他们自愿出力，所得的承认却很少。人们向来觉得，做这种事，论声望远不及当初想出证明来。可是我们这一行少不得这道手续。数学家个人的成就，正是由此才化为大家共同的进步，加深了大家对数学的理解。</p>
+<p>在这个过程中，人工智能评估工具大可帮忙作一番初筛。譬如，今天期刊用软件查抄袭，将来也可以自动把核实得不够充分、没有交代思想出处、论述不成条理的来稿挑出来，分别处理。实行起来虽难免有争议，却能省下行家的心力。这种心力实在有限。不过，通过了机器的筛选，离得到同行的承认还远。我想，出版这件事，总归少不了人来审稿。</p>
+<p>即便文章发表了，事情也还没有完。一门学科中重要的结果，终究要写进公认的教科书和参考书，定下传授给下一代学生的讲法。我们不妨把这个过程叫作「经典化」。拿一条定理来说，得重新斟酌它的叙述，看看说到多么一般才最为自然。还得为它找出最恰当的证明，最早找到的那个未必就最合适。再把这条定理同邻近的结果联系起来，久而久之，它便成了本行人人习用的工具。</p>
+<p>各个环节中，这一步最慢。它须待许多人反复斟酌，逐渐取得共识，也最难靠人工智能工具来催促。依我看，整件事中最有价值的恰恰是这一步。数学上有许多应用，要等到所依据的理论这样消化透了，才做得起来。就连人工智能工具本身，今天在数学上所以能有这样的成绩，也大大得力于几百年来数学家煞费苦心、建了又重建的那些经典理论。说那些工具的训练材料正是这番经典化工夫的产物，丝毫没有夸张。</p>
+<p>这样，关于解题的目标，我们也许可以定稿了。</p>
+<p><strong>目标 6.5（定稿？）</strong>　解决悬而未决的问题，核实解答无误，把结果讲清楚，使数学界消化它，承认它，终于把它纳入本门学科的经典理论。</p>
+<figure class="illustration"><div class="figure-images"><img src="/img/TaoMathAI/proof-5-zh.svg" alt="未决问题 → 待核实的解答 → 经核实的解答 → 写得清楚的解答 → 同行认可的解答 → 纳入经典理论的解答"></div><figcaption>图 4　从目标 6.1 到目标 6.5，几经修改，起初的一支箭头成了前后相接的五个环节。历来数学界明说的目标，却只有头一个。</figcaption></figure>
+
+<p>图 4 所画的经过恐怕仍嫌简单，还有仔细推敲的余地。不过，从中已经可以看出，拿一个像解题这样表面上再明白不过的目标来，拆开细看，里面原来还含着多少没有明说、却值得一一说清的用意。</p>
+<h2 id="7-从证明的稀缺到证明的丰裕"><a href="#7-从证明的稀缺到证明的丰裕" class="headerlink" title="7　从证明的稀缺到证明的丰裕"></a>7　从证明的稀缺到证明的丰裕</h2><p>工作假设若成立，而我们的制度和风气又没有相应的改变，图 4 中各步衔接的地方，便会出现严重的「阻抗失配」。换一个不大雅驯的比方，证明多了，我们要闹消化不良了。</p>
+<ul>
+<li>人工智能写出证明来，快得叫人来不及核对。</li>
+<li>核对过的证明积了下来，又来不及写成人家读得懂的文章。</li>
+<li>即便只收既正确又写得好的证明，靠同行自愿出力来审稿的老办法也将应付不来。</li>
+<li>就是已经发表的证明，数目也还太多，数学界来不及把它们整理成可以传之久远的定本。</li>
+</ul>
+<p>总之，我们将从一个证明稀缺的时代，走到一个证明丰裕的时代。我们的大多数制度和惯例，从期刊、优先权的约定、聘任和晋升的标准、各种奖项，一直到「研究计划」这个观念本身，都是在证明稀缺的前提下形成的。到了证明丰裕的年头，运转起来不大灵便，又有什么可奇怪的呢？</p>
+<p>其实，现代人工智能还没有问世，消化不良的征候便已露头。文献的数量日益增加，重要的证明愈写愈长，愈来愈专门，审稿制度不堪重负，也早已有大量记载。人工智能的到来，会使这些积年的困难加重许多。</p>
+<h2 id="8-从目标谈到几条建议"><a href="#8-从目标谈到几条建议" class="headerlink" title="8　从目标谈到几条建议"></a>8　从目标谈到几条建议</h2><p>解题的各项目标一经分辨清楚，前面所说的种种不相衔接之处，发生在哪一步，妨碍了哪一件我们所看重的事，也都有了着落。这样一来，也就比较容易看出该怎样应付了。我无意在这里提出一整套方案。2026 年 6 月公布、得到国际数学联盟赞同的《莱顿人工智能与数学宣言》[<a href="#ref-11">11</a>]，依我看，便是一个极好的起点。宣言发端于 2025 年在莱顿洛伦兹中心举行的一次研讨会，共有二十三条建议，分别写给数学家个人、数学团体和非营利资助机构，以及制定政策的人。</p>
+<p>宣言全文就不抄录了。我从写给数学家个人的建议中选出四条，照上面的看法，略加几句评说。</p>
+<blockquote>
+<p><strong>说明使用工具的情形。</strong> 请如实说明使用自动化工具的情形。大语言模型、机器学习系统、证明助手以及其他数学软件，都在此列。请在论文中专设一节，题为「工具及计算资源使用说明」。许多期刊、出版机构和专业团体已有这方面的指引。这一节的具体写法势必会变，我们希望作者遵循联合国教科文组织《开放科学建议书》[<a href="#ref-22">22</a>] 和 FAIR 原则 [<a href="#ref-23">23</a>] 所体现的精神。担任审稿人时，请遵守出版机构的规定。如获准使用人工智能，请说明用在何处、怎样使用，并对自己提出的各项重要建议负责。</p>
+</blockquote>
+<p>有一种情形，我们无论如何得设法避免。作者私下里用人工智能工具帮助自己做研究，怕受同行指摘，便把这件事瞒了下来。（我自己写这篇文章时怎样用了人工智能工具，见第十节。）</p>
+<blockquote>
+<p><strong>为审稿人提供方便。</strong> 借助人工智能撰写论文，有时会带进一些使审稿人多费周折的内容。请说明使用工具的情形，准确、完整地引述前人的结果，在办得到而又合宜的场合，附上形式化证明，好让同行容易审阅你的工作。</p>
+</blockquote>
+<p>说得宽一点，我以为，我们这一行把找出证明这件事看得太重了，尤其看重谁「第一个」把题解了出来。这一头不妨看轻些。相应地，消化证明的种种工作，从讲解、审稿、发表，直到编入经典理论，都该多受几分重视。贝西斯最近有篇文章 [<a href="#ref-2">2</a>]，也谈到我们应当走出以生产证明为主的「定理经济」。</p>
+<blockquote>
+<p><strong>作者的功劳和责任都归于人。</strong> 一项工作的功劳和责任，仍应归于数学界中做这项工作的人，两者都不应归给自动化系统。人工智能也许使人看不清一项成果背后许多人共同付出的劳动，却代替不了这种劳动。</p>
+</blockquote>
+<blockquote>
+<p><strong>用心查明思想的出处。</strong> 自动化工具在辨明思想来源方面有些众所周知的缺陷，我们因而有责任主动查明一项新成果得益于前人的哪些工作，把功劳归给应得的人。出处若未能查明到令人满意的地步，也请在发表时明说。</p>
+</blockquote>
+<p>我自己倒有个粗略的准则。试想请作者就这项结果给同行作一场报告，内容要正确，来龙去脉要讲得清楚，谁的贡献也要交代得明白，经得起行家的推敲。作者倘若不能使人信服他有本领作这样一场报告，这项结果便不宜发表。一篇证明，倘若没有一个人讲得清楚，纵使通过了形式化验证，也该算作尚未完成。</p>
+<h2 id="9-末了的几句话"><a href="#9-末了的几句话" class="headerlink" title="9　末了的几句话"></a>9　末了的几句话</h2><p>单就解题而言，我们有许多向来无须明说的目标和价值判断。一旦作了前面的工作假设，便不得不逐一检点了。数学家的工作还有许多方面，大概都会受这项假设的影响。教书、指导学生、聘任同事、申请研究经费、审稿、向公众介绍数学，凡此种种，都值得各自作一番同样的考察。</p>
+<p>所得的结论不会千篇一律。有些地方，尤其在教育和培养年轻数学家方面，务必让人看清我们的工作中有哪些事非得人来做不可，人工智能工具的使用也须有相当严格的限制。作业全做对了，并不等于我们就培养出了一位数学家。</p>
+<p>另有些地方，我们倒要主动些。人工智能工具怎样用到日常工作中去最为妥当，得由我们自己依照本行的需要来定，不能听凭出售这些工具的厂商替我们作主。在惯用的工作方法和设施以外，还得添些新的。譬如，大家合力把数学形式化，按一定的条理建立问题数据库，另辟园地，既让人有地方把数学讲清楚，也让做出了否定的结果、或是只解决了一部分问题的人有地方发表。附录 A 中列举了几例。</p>
+<p>最要紧的是，数学界得坐到一起来，开诚布公地谈谈这里分出来的两个问题。一个是人工智能能做些什么，一个是我们自己想做些什么，又看重些什么。《莱顿宣言》里还有一条建议，说的也是这件事。</p>
+<blockquote>
+<p><strong>参与公共讨论。</strong> 数学家有责任支持严肃的科学报道，参与公共讨论。凡是借助人工智能做的研究，都应向公众讲明所用的方法、所得的结果以及它们的来龙去脉。谈到自己本行的工作，这一点尤其要紧。有人说一项结果如何深、如何难、如何重要，判断这些话说得是否得当，需要专门的学识。我们也希望数学家寻找机会，同面临相似困难的研究者和创作者合作，给他们以支持。</p>
+</blockquote>
+<h2 id="10-致谢"><a href="#10-致谢" class="headerlink" title="10　致谢"></a>10　致谢</h2><p>本文根据我于 2026 年 7 月在国际数学家大会上所作的一次公众演讲写成。感谢 Bryna Kra、Jeremy Avigad、Martin Hairer、Akshay Venkatesh 和 Emily Riehl 对讲稿初稿提出的意见。</p>
+<p>查找文献、绘制图表、自动补全文字以及把幻灯片改写成文章时，我都借助了人工智能。</p>
+<h2 id="附录-A-一些新的工作方法和设施"><a href="#附录-A-一些新的工作方法和设施" class="headerlink" title="附录 A　一些新的工作方法和设施"></a>附录 A　一些新的工作方法和设施</h2><p>上文提到的种种新设施，已有一些人在着手建设。举几项现成的例子，供有兴趣的读者参考。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://mathlib.org/">Mathlib</a> [<a href="#ref-12">12</a>]，统一的形式化数学库。</li>
+<li><a target="_blank" rel="noopener" href="https://www.mathematicaldiscourse.org/">Mathematical Discourse</a> [<a href="#ref-4">4</a>]，刊载数学研究报告、实行同行评审的视频期刊。</li>
+<li><a target="_blank" rel="noopener" href="https://www.erdosproblems.com/">埃尔德什问题数据库</a> [<a href="#ref-5">5</a>]。</li>
+<li><a target="_blank" rel="noopener" href="https://github.com/teorth/optimizationproblems">最优化常数数据库</a> [<a href="#ref-20">20</a>]。</li>
+<li><a target="_blank" rel="noopener" href="https://competition.sair.foundation/competitions">SAIR 基金会数学竞赛</a> [<a href="#ref-15">15</a>]。</li>
+<li><a target="_blank" rel="noopener" href="https://1stproof.org/">First Proof 计划</a> [<a href="#ref-7">7</a>]。</li>
+<li><a target="_blank" rel="noopener" href="https://palomar-registry.org/">Palomar 形式化证明登记簿</a>。</li>
+</ul>
+<h2 id="原注"><a href="#原注" class="headerlink" title="原注"></a>原注</h2><p><span id="note-1"></span><a href="#call-1">注 1 ↩</a>　人工智能的影响当然远远超出数学的范围。这个题目太大，这里谈不了。</p>
+<p><span id="note-2"></span><a href="#call-2">注 2 ↩</a>　关于形式化近来的进展，详见文献 [<a href="#ref-1">1</a>]。</p>
+<p><span id="note-3"></span><a href="#call-3">注 3 ↩</a>　关于网上数学社群如何兴起、繁荣，参看文献 [<a href="#ref-13">13</a>]。</p>
+<p><span id="note-4"></span><a href="#call-4">注 4 ↩</a>　也许正是无可挑剔得过了头。</p>
+<h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
+<li><span id="ref-1"></span>J. Avigad, Mathematics and the formal turn, Bull. AMS 61 (2024), 225–240.</li>
+<li><span id="ref-2"></span>D. Bessis, The fall of the theorem economy, Apr 21, 2026, <a target="_blank" rel="noopener" href="https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy">https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy</a>.</li>
+<li><span id="ref-3"></span>J. Bourgain, Besicovitch type maximal operators and applications to Fourier analysis, Geom. Funct. Anal. 1 (1991), no. 2, 147–187.</li>
+<li><span id="ref-4"></span>Mathematical Discourse, a peer-reviewed video journal for mathematical research talks, <a target="_blank" rel="noopener" href="https://www.mathematicaldiscourse.org/">https://www.mathematicaldiscourse.org/</a>.</li>
+<li><span id="ref-5"></span>T. Bloom, Erdős problems, <a target="_blank" rel="noopener" href="https://www.erdosproblems.com/">https://www.erdosproblems.com</a>.</li>
+<li><span id="ref-6"></span>M. Abouzaid, N. Srivastava, et al., First Proof Second Batch, preprint, 2026. <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2606.18119">arXiv:2606.18119</a>.</li>
+<li><span id="ref-7"></span>First Proof Project, <a target="_blank" rel="noopener" href="https://1stproof.org/">https://1stproof.org/</a>.</li>
+<li><span id="ref-8"></span>K. Gödel, Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I, Monatshefte für Mathematik und Physik 38 (1931), 173–198.</li>
+<li><span id="ref-9"></span>C. A. E. Goodhart, Problems of monetary management: the U.K. experience, in Papers in Monetary Economics, Vol. I, Reserve Bank of Australia, 1975.</li>
+<li><span id="ref-10"></span>L. de Moura, S. Ullrich, The Lean 4 theorem prover and programming language, Automated Deduction — CADE 28, Lecture Notes in Comput. Sci. 12699, Springer, 2021, 625–635.</li>
+<li><span id="ref-11"></span>The Leiden Declaration on Artificial Intelligence and Mathematics, June 2, 2026, <a target="_blank" rel="noopener" href="https://leidendeclaration.ai/">https://leidendeclaration.ai/</a>, <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.20302944">doi:10.5281/zenodo.20302944</a>.</li>
+<li><span id="ref-12"></span>The mathlib Community, The Lean mathematical library, Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), 367–381.</li>
+<li><span id="ref-13"></span>A. Pease, U. Martin, F. S. Tanswell, and A. Aberdein, Using crowdsourced mathematics to understand mathematical practice, ZDM 52 (2020), 1087–1098.</li>
+<li><span id="ref-14"></span>B. Russell, The Principles of Mathematics, Cambridge University Press, 1903.</li>
+<li><span id="ref-15"></span>SAIR Foundation competitions, <a target="_blank" rel="noopener" href="https://competition.sair.foundation/competitions">https://competition.sair.foundation/competitions</a>.</li>
+<li><span id="ref-16"></span>M. Strathern, “Improving ratings”: audit in the British University system, European Review 5 (1997), no. 3, 305–321.</li>
+<li><span id="ref-17"></span>P. Sarnak, T. Tao, I. Daubechies, F. Delbaen, L. Guth, S. Jitomirskaya, A. Kontorovich, E. Lindenstrauss, V. Milman, G. Pisier, Z. Rudnick, W. Schlag, G. Staffilani, P. Varjú, Remembering Jean Bourgain (1954–2018), Notices Amer. Math. Soc. 68 (2021), no. 6, 942–957.</li>
+<li><span id="ref-18"></span>T. Tao, What is good mathematics?, Mathematical Perspectives, Bull. Amer. Math. Soc. 44 (2007), 623–634.</li>
+<li><span id="ref-19"></span>T. Tao, Exploring the toolkit of Jean Bourgain, Bull. Amer. Math. Soc. 58 (2021), 155-171. <a target="_blank" rel="noopener" href="https://doi.org/10.1090/bull/1716">doi:10.1090/bull/1716</a>.</li>
+<li><span id="ref-20"></span>T. Tao et al., A database of optimization constants, <a target="_blank" rel="noopener" href="https://github.com/teorth/optimizationproblems">https://github.com/teorth/optimizationproblems</a>.</li>
+<li><span id="ref-21"></span>W. P. Thurston, On proof and progress in mathematics, Bull. Amer. Math. Soc. (N.S.) 30 (1994), no. 2, 161–177. <a target="_blank" rel="noopener" href="https://arxiv.org/abs/math/9404236">arXiv:math/9404236</a>.</li>
+<li><span id="ref-22"></span>UNESCO, UNESCO Recommendation on Open Science, UNESCO, Paris, 2021. <a target="_blank" rel="noopener" href="https://doi.org/10.54677/MNMH8546">https://doi.org/10.54677/MNMH8546</a>.</li>
+<li><span id="ref-23"></span>M. D. Wilkinson et al., The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data 3 (2016), Article 160018. <a target="_blank" rel="noopener" href="https://doi.org/10.1038/sdata.2016.18">https://doi.org/10.1038/sdata.2016.18</a>.</li>
+</ol>
+<hr>
+<p>原稿日期为 2026 年 8 月 18 日。作者任职于加州大学洛杉矶分校数学系（Los Angeles, CA 90095-1555），电子邮箱为 <a href="mailto:tao@math.ucla.edu">tao@math.ucla.edu</a>。</p>
+<p><strong>2020 年数学主题分类</strong>　主类 00A30，次类 01A80、68T01、68V20、68V35。</p>
+<p><strong>关键词</strong>　人工智能，数学实践，数学哲学，形式化，证明助手，同行评审，古德哈特定律，数学的价值。</p>
+</div>
+    
+    <dialog id="viewer" aria-label="查看图片">
+      <div class="viewer-bar">
+        <button type="button" data-zoom="-1" aria-label="缩小">−</button>
+        <button type="button" data-zoom="0">适应窗口</button>
+        <button type="button" data-zoom="1" aria-label="放大">+</button>
+        <button type="button" class="dismiss" aria-label="关闭">×</button>
+      </div>
+      <div class="canvas" tabindex="0"><img alt=""></div>
+      <div class="caption"></div>
+    </dialog>
+    
+    <script defer src="/reader.js"></script>
+    <nav class="adjacent" aria-label="相邻文章">
+      <a rel="prev" href="/2026/12/19/SLtransform/">← Sturm–Liouville 问题与本征函数变换</a>
+      
+    </nav>
+    
+    <details class="comments" id="discussion"><summary>讨论</summary>
+    <script>
+      document.querySelector('#discussion').addEventListener('toggle',function(){
+        if(!this.open || this.querySelector('script[src]')) return;
+        const client=document.createElement('script');
+        const attrs=this.querySelector('template').content.firstElementChild.attributes;
+        for(const attr of attrs) client.setAttribute(attr.name,attr.value);
+        this.appendChild(client);
+      });
+    </script>
+    <template><script src="https://giscus.app/client.js" data-repo="Gypsophila-cx/giscus" data-repo-id="R_kgDOLpqKNQ" data-category="Announcements" data-category-id="DIC_kwDOLpqKNc4CeceR" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-theme="light" data-lang="zh-CN" data-loading="lazy" crossorigin="anonymous" async></script></template>
+    </details>
+  </article>
+
+</main>
+<footer><span>© Xi Chen</span><a href="/atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

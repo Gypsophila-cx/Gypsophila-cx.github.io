@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="416" viewBox="0 0 620 416" role="img" aria-labelledby="title" xml:lang="zh-CN">
+<title id="title">解奥赛题、解埃尔德什的问题、解决研究问题、创作传世之作、培养下一代、建设学术共同体、应用知识、建立理论</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#226781" d="M0 0L8 4 0 8 2 4Z"/></marker></defs>
+<g text-anchor="middle" font-family="Source Han Serif SC, Songti SC, SimSun, Noto Serif CJK SC, serif">
+<ellipse cx="310" cy="208" rx="81" ry="78" fill="#f4f8f9"/>
+<text x="310" y="208" fill="#1d3043" font-size="24"><tspan x="310" dy="0.34em">数学知识</tspan></text>
+<path d="M310 130L310 73" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="35" fill="#1d3043" font-size="21"><tspan x="310" dy="0.34em">解奥赛题</tspan></text>
+<path d="M375 156L432 109" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="503" y="82" fill="#1d3043" font-size="21"><tspan x="503" dy="0.34em">解埃尔德什的问题</tspan></text>
+<path d="M391 208L433 208" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="522" y="208" fill="#1d3043" font-size="21"><tspan x="522" dy="0.34em">解决研究问题</tspan></text>
+<path d="M375 260L432 307" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="504" y="333" fill="#1d3043" font-size="21"><tspan x="504" dy="0.34em">创作传世之作</tspan></text>
+<path d="M310 286L310 343" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="381" fill="#1d3043" font-size="21"><tspan x="310" dy="0.34em">培养下一代</tspan></text>
+<path d="M245 260L188 307" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="115" y="333" fill="#1d3043" font-size="21"><tspan x="115" dy="0.34em">建设学术共同体</tspan></text>
+<path d="M229 208L187 208" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="98" y="208" fill="#1d3043" font-size="21"><tspan x="98" dy="0.34em">应用知识</tspan></text>
+<path d="M245 156L188 109" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="112" y="82" fill="#1d3043" font-size="21"><tspan x="112" dy="0.34em">建立理论</tspan></text>
+</g></svg>

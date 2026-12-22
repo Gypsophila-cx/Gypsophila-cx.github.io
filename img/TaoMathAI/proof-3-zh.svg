@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="216" viewBox="0 0 620 216" role="img" aria-labelledby="title" xml:lang="zh-CN">
+<title id="title">未决问题 → 待核实的解答 → 经核实的解答 → 写得清楚的解答</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#226781" d="M0 0L8 4 0 8 2 4Z"/></marker></defs>
+<g text-anchor="middle" font-family="Source Han Serif SC, Songti SC, SimSun, Noto Serif CJK SC, serif">
+<rect x="4" y="19" width="230" height="58" rx="4" fill="#f4f8f9"/>
+<text x="119" y="48" fill="#1d3043" font-size="22"><tspan x="119" dy="0.34em">未决问题</tspan></text>
+<rect x="386" y="19" width="230" height="58" rx="4" fill="#f4f8f9"/>
+<text x="501" y="48" fill="#1d3043" font-size="22"><tspan x="501" dy="0.34em">待核实的解答</tspan></text>
+<rect x="386" y="139" width="230" height="58" rx="4" fill="#f4f8f9"/>
+<text x="501" y="168" fill="#1d3043" font-size="22"><tspan x="501" dy="0.34em">经核实的解答</tspan></text>
+<rect x="4" y="139" width="230" height="58" rx="4" fill="#e5f0f3"/>
+<text x="119" y="168" fill="#226781" font-size="22"><tspan x="119" dy="0.34em">写得清楚的解答</tspan></text>
+<path d="M234 48H382" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="30" fill="#226781" font-size="20"><tspan x="310" dy="0.34em">找出证明</tspan></text>
+<path d="M501 77V136" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="434" y="107" fill="#226781" font-size="19"><tspan x="434" dy="0.34em">核实证明</tspan></text>
+<path d="M386 168H238" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="151" fill="#226781" font-size="19"><tspan x="310" dy="0.34em">讲清证明</tspan></text>
+</g></svg>

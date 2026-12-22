@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="192" viewBox="0 0 620 192" role="img" aria-labelledby="title" xml:lang="en">
+<title id="title">The two goals point in broadly the same direction.</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#226781" d="M0 0L8 4 0 8 2 4Z"/></marker></defs>
+<g text-anchor="middle" font-family="Georgia, Times New Roman, serif">
+<text x="100" y="96" fill="#1d3043" font-size="23"><tspan x="100" dy="-0.23999999999999994em">Mathematical</tspan><tspan x="100" dy="1.16em">knowledge</tspan></text>
+<path d="M192 96L460 50" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="524" y="50" fill="#226781" font-size="23"><tspan x="524" dy="0.34em">Goal 1</tspan></text>
+<path d="M192 96L460 142" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="524" y="142" fill="#226781" font-size="23"><tspan x="524" dy="0.34em">Goal 2</tspan></text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="416" viewBox="0 0 620 416" role="img" aria-labelledby="title" xml:lang="en">
+<title id="title">Solve Olympiad problems, Solve Erdős problems, Solve research problems, Create enduring aesthetic works, Train the next generation, Build community, Apply knowledge, Build theory</title>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#226781" d="M0 0L8 4 0 8 2 4Z"/></marker></defs>
+<g text-anchor="middle" font-family="Georgia, Times New Roman, serif">
+<ellipse cx="310" cy="208" rx="81" ry="78" fill="#f4f8f9"/>
+<text x="310" y="208" fill="#1d3043" font-size="22"><tspan x="310" dy="-0.23999999999999994em">Mathematical</tspan><tspan x="310" dy="1.16em">knowledge</tspan></text>
+<path d="M310 130L310 73" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="35" fill="#1d3043" font-size="20"><tspan x="310" dy="-0.23999999999999994em">Solve Olympiad</tspan><tspan x="310" dy="1.16em">problems</tspan></text>
+<path d="M375 156L432 109" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="503" y="82" fill="#1d3043" font-size="20"><tspan x="503" dy="-0.23999999999999994em">Solve Erdős</tspan><tspan x="503" dy="1.16em">problems</tspan></text>
+<path d="M391 208L433 208" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="522" y="208" fill="#1d3043" font-size="20"><tspan x="522" dy="-0.23999999999999994em">Solve research</tspan><tspan x="522" dy="1.16em">problems</tspan></text>
+<path d="M375 260L432 307" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="504" y="333" fill="#1d3043" font-size="20"><tspan x="504" dy="-0.23999999999999994em">Create enduring</tspan><tspan x="504" dy="1.16em">aesthetic works</tspan></text>
+<path d="M310 286L310 343" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="310" y="381" fill="#1d3043" font-size="20"><tspan x="310" dy="-0.23999999999999994em">Train the</tspan><tspan x="310" dy="1.16em">next generation</tspan></text>
+<path d="M245 260L188 307" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="115" y="333" fill="#1d3043" font-size="20"><tspan x="115" dy="-0.23999999999999994em">Build</tspan><tspan x="115" dy="1.16em">community</tspan></text>
+<path d="M229 208L187 208" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="98" y="208" fill="#1d3043" font-size="20"><tspan x="98" dy="-0.23999999999999994em">Apply</tspan><tspan x="98" dy="1.16em">knowledge</tspan></text>
+<path d="M245 156L188 109" fill="none" stroke="#226781" stroke-width="2" marker-end="url(#tip)"/>
+<text x="112" y="82" fill="#1d3043" font-size="20"><tspan x="112" dy="-0.23999999999999994em">Build</tspan><tspan x="112" dy="1.16em">theory</tspan></text>
+</g></svg>
