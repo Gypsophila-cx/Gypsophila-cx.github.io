@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="608" viewBox="0 0 660 608" role="img" aria-labelledby="title desc" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title id="title">以第三个字「水」为查询，计算一个头的输出</title>
+<desc id="desc">同一列权重依次为八分之一、八分之一、八分之二、八分之四。仅改变末行的值向量，原来的和为八分之五与八分之九，新的和为八分之十三与八分之一。</desc>
+
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="49" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#193a54">位置</text>
+<text x="151" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#193a54">得分</text>
+<text x="288" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#193a54">权重</text>
+<text x="431" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#193a54">值向量</text>
+<text x="571" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#193a54">加权后</text>
+<path d="M6 57L654 57" fill="none" stroke="#193a54" stroke-width="2"/>
+<text x="49" y="99" text-anchor="middle" font-size="26" font-weight="700" fill="#1e3241">我</text>
+<text x="151" y="99" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">0</text>
+<text x="288" y="99" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">1/8</text>
+<text x="431" y="99" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">(1, 0)</text>
+<text x="571" y="99" text-anchor="middle" font-size="24" font-weight="400" fill="#1e3241">(1/8, 0)</text>
+<rect x="228" y="109" width="120" height="7" rx="3" fill="#d9e0e8" stroke="none" stroke-width="1"/>
+<rect x="228" y="109" width="15" height="7" rx="3" fill="#225d85" stroke="none" stroke-width="1"/>
+<text x="49" y="171" text-anchor="middle" font-size="26" font-weight="700" fill="#1e3241">爱</text>
+<text x="151" y="171" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">0</text>
+<text x="288" y="171" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">1/8</text>
+<text x="431" y="171" text-anchor="middle" font-size="26" font-weight="400" fill="#1e3241">(0, 1)</text>
+<text x="571" y="171" text-anchor="middle" font-size="24" font-weight="400" fill="#1e3241">(0, 1/8)</text>
+<rect x="228" y="181" width="120" height="7" rx="3" fill="#d9e0e8" stroke="none" stroke-width="1"/>
+<rect x="228" y="181" width="15" height="7" rx="3" fill="#225d85" stroke="none" stroke-width="1"/>
+<rect x="6" y="204" width="648" height="64" rx="5" fill="#eaf3f9" stroke="none" stroke-width="1"/>
+<text x="49" y="243" text-anchor="middle" font-size="26" font-weight="700" fill="#225d85">水</text>
+<text x="151" y="243" text-anchor="middle" font-size="26" font-weight="400" fill="#225d85">ln 2</text>
+<text x="288" y="243" text-anchor="middle" font-size="26" font-weight="400" fill="#225d85">2/8</text>
+<text x="431" y="243" text-anchor="middle" font-size="26" font-weight="400" fill="#225d85">(2, 0)</text>
+<text x="571" y="243" text-anchor="middle" font-size="24" font-weight="400" fill="#225d85">(4/8, 0)</text>
+<rect x="228" y="253" width="120" height="7" rx="3" fill="#d9e0e8" stroke="none" stroke-width="1"/>
+<rect x="228" y="253" width="30" height="7" rx="3" fill="#225d85" stroke="none" stroke-width="1"/>
+<rect x="6" y="276" width="648" height="64" rx="5" fill="#e4f4f0" stroke="none" stroke-width="1"/>
+<text x="49" y="315" text-anchor="middle" font-size="26" font-weight="700" fill="#006c65">课</text>
+<text x="151" y="315" text-anchor="middle" font-size="26" font-weight="400" fill="#006c65">ln 4</text>
+<text x="288" y="315" text-anchor="middle" font-size="26" font-weight="400" fill="#006c65">4/8</text>
+<text x="431" y="315" text-anchor="middle" font-size="26" font-weight="400" fill="#006c65">(0, 2)</text>
+<text x="571" y="315" text-anchor="middle" font-size="24" font-weight="400" fill="#006c65">(0, 8/8)</text>
+<rect x="228" y="325" width="120" height="7" rx="3" fill="#d9e0e8" stroke="none" stroke-width="1"/>
+<rect x="228" y="325" width="60" height="7" rx="3" fill="#006c65" stroke="none" stroke-width="1"/>
+<path d="M6 352L654 352" fill="none" stroke="#193a54" stroke-width="2"/>
+<text x="22" y="397" text-anchor="start" font-size="24" font-weight="700" fill="#193a54">四行相加</text>
+<text x="288" y="397" text-anchor="middle" font-size="26" font-weight="700" fill="#193a54">1</text>
+<text x="571" y="397" text-anchor="middle" font-size="26" font-weight="700" fill="#006c65">(5/8, 9/8)</text>
+<text x="22" y="460" text-anchor="start" font-size="24" font-weight="700" fill="#a14723">若把「课」换成「鸟」</text>
+<rect x="6" y="479" width="648" height="60" rx="5" fill="#fff1e6" stroke="none" stroke-width="1"/>
+<text x="49" y="517" text-anchor="middle" font-size="26" font-weight="700" fill="#a14723">鸟</text>
+<text x="151" y="517" text-anchor="middle" font-size="26" font-weight="400" fill="#a14723">ln 4</text>
+<text x="288" y="517" text-anchor="middle" font-size="26" font-weight="400" fill="#a14723">4/8</text>
+<text x="431" y="517" text-anchor="middle" font-size="26" font-weight="400" fill="#a14723">(2, 0)</text>
+<text x="571" y="517" text-anchor="middle" font-size="24" font-weight="400" fill="#a14723">(8/8, 0)</text>
+<text x="22" y="585" text-anchor="start" font-size="24" font-weight="700" fill="#193a54">新的和</text>
+<text x="288" y="585" text-anchor="middle" font-size="26" font-weight="700" fill="#193a54">1</text>
+<text x="571" y="585" text-anchor="middle" font-size="26" font-weight="700" fill="#a14723">(13/8, 1/8)</text>
+</svg>

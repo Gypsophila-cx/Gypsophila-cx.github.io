@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="580" viewBox="0 0 660 580" role="img" aria-labelledby="title desc" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title id="title">从第一个位置到第四个位置</title>
+<desc id="desc">沿绿色箭头读图。单向循环依次更新三个状态。步长一、宽度三的居中卷积每层最多移一个位置。全局自注意力只需一层。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path fill="#006c65" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="211" y="39" text-anchor="middle" font-size="29" font-weight="700" fill="#193a54">我</text>
+<text x="334" y="39" text-anchor="middle" font-size="29" font-weight="700" fill="#193a54">爱</text>
+<text x="457" y="39" text-anchor="middle" font-size="29" font-weight="700" fill="#193a54">水</text>
+<text x="580" y="39" text-anchor="middle" font-size="29" font-weight="700" fill="#193a54">课</text>
+<path d="M14 60L646 60" fill="none" stroke="#cbd8e0" stroke-width="2"/>
+<path d="M14 152L646 152" fill="none" stroke="#cbd8e0" stroke-width="2"/>
+<path d="M14 411L646 411" fill="none" stroke="#cbd8e0" stroke-width="2"/>
+<text x="20" y="101" text-anchor="start" font-size="25" font-weight="700" fill="#193a54">单向循环</text>
+<text x="20" y="132" text-anchor="start" font-size="22" font-weight="400" fill="#526575">传递 3 次</text>
+<circle cx="211" cy="106" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<path d="M225 106L317 106" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="334" cy="106" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<path d="M348 106L440 106" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="457" cy="106" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<path d="M471 106L563 106" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="580" cy="106" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<text x="20" y="255" text-anchor="start" font-size="25" font-weight="700" fill="#193a54">局部卷积</text>
+<text x="20" y="287" text-anchor="start" font-size="22" font-weight="400" fill="#526575">宽度为 3</text>
+<text x="20" y="318" text-anchor="start" font-size="22" font-weight="400" fill="#526575">经过 3 层</text>
+<text x="20" y="478" text-anchor="start" font-size="25" font-weight="700" fill="#193a54">自注意力</text>
+<text x="20" y="510" text-anchor="start" font-size="22" font-weight="400" fill="#526575">经过 1 层</text>
+<path d="M211 376L211 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 376L334 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 376L211 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 376L334 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 376L457 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 376L334 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 376L457 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 376L580 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 376L457 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 376L580 313" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 313L211 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 313L334 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 313L211 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 313L334 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 313L457 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 313L334 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 313L457 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 313L580 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 313L457 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 313L580 250" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 250L211 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 250L334 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 250L211 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 250L334 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 250L457 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 250L334 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 250L457 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 250L580 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 250L457 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 250L580 187" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M223.46060710802132 369.6177378227208L318.8692627974027 320.7498897866962" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M346.4606071080213 306.6177378227208L441.8692627974027 257.7498897866962" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M469.4606071080213 243.61773782272078L564.8692627974027 194.74988978669617" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="211" cy="376" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="376" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="376" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="376" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="211" cy="313" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="313" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="313" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="313" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="211" cy="250" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="250" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="250" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="250" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="211" cy="187" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="187" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="187" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="187" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<path d="M211 549L211 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 549L334 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 549L457 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M211 549L580 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 549L211 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 549L334 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 549L457 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M334 549L580 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 549L211 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 549L334 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 549L457 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M457 549L580 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 549L211 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 549L334 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 549L457 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M580 549L580 444" fill="none" stroke="#c2d0da" stroke-width="2"/>
+<path d="M224.46545864406582 545.1683654264854L563.6490859322058 448.6526991249821" fill="none" stroke="#006c65" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="211" cy="549" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="549" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="549" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="549" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="211" cy="444" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="334" cy="444" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="444" r="13" fill="#d3dfe7" stroke="white" stroke-width="2"/>
+<circle cx="580" cy="444" r="13" fill="#006c65" stroke="white" stroke-width="2"/>
+</svg>

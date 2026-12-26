@@ -113,9 +113,17 @@ summary {cursor:pointer; color:var(--blue);}
 .prose :is(p, figure, pre, ol, ul, table) {margin:1em 0;}
 .prose li :is(p,ul,ol) {margin:.38em 0;}
 .prose :is(ul,ol) {padding-left:1.65em;}
-.prose :is(h1,h2,h3,h4) {margin:1.65em 0 .65em;scroll-margin-top:1rem;}
+.prose :is(h1,h2,h3,h4,h5,h6) {
+  margin:1.8em 0 .7em;
+  scroll-margin-top:1rem;
+  text-align:center;
+  font-weight:700;
+  line-height:1.45;
+  text-wrap:balance;
+  break-after:avoid;
+}
 .prose h1 {font-size:1.74rem;}
-.prose h4 {font-weight:bold;}
+.prose :is(h4,h5,h6) {font-size:1em;}
 .prose hr {border:0;border-top:1px solid var(--line);margin:2rem 0;}
 .prose img, .prose iframe, .prose video, .prose > svg {max-width:100%;}
 .prose img {height:auto;}
